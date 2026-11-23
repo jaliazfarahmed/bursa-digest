@@ -1,50 +1,35 @@
 {
   "version": "1.0",
-  "digest_date": "2026-11-20",
-  "updated_at": "2026-11-20T08:58:00+08:00",
+  "digest_date": "2026-11-23",
+  "updated_at": "2026-11-23T09:05:00+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "source": "BMB News Bot",
   "sections": {
     "contract": [
       {
-        "company": "Shin Yang Group Bhd",
-        "stock_code": "SHINYANG",
+        "company": "Geohan Corp Bhd",
+        "stock_code": "GEOHAN",
         "category": "contract",
-        "headline": "Shin Yang wins RM316 million Home Ministry offshore patrol vessel contract",
-        "summary": "Accepted a letter of award from the Home Ministry to complete remaining works on OPV 2 (RM129.56m) and OPV 3 (RM186.44m) for the Malaysian Maritime Enforcement Agency, excluding sales tax. Commenced 15 Oct 2026 and runs 36 months to 14 Oct 2029.",
+        "headline": "Geohan secures new piling and substructure contracts worth RM119.9 million",
+        "summary": "Subsidiary Geohan Sdn Bhd won piling/substructure works for UEM Sunrise and Paramount Group projects, plus two contracts for Mah Sing's M Amaya and M Mira. YTD wins reach RM399m; outstanding order book RM467.9m.",
         "date": "2026-11-20",
         "source_name": "The Star Business",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/20/shin-yang-in-rm316mil-govt-contract-win",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/20/geohan-announces-new-job-wins-valued-at-rm1199mil",
         "caution": null,
-        "deal_type": "loa",
+        "deal_type": "contract",
         "binding": true,
-        "value_rm": 316000000,
-        "counterparty": "Home Ministry (Malaysia)"
-      },
-      {
-        "company": "Seremban Engineering Bhd",
-        "stock_code": "SEB",
-        "category": "contract",
-        "headline": "SEB secures RM65.5 million data centre drainage and water tank subcontract",
-        "summary": "Letter of award from major shareholder MIE Industrial Sdn Bhd for Package 1 drainage and water tank works for a data centre in Negeri Sembilan. Expected 20 Nov 2026 to 30 Apr 2027 (5.5 months).",
-        "date": "2026-11-19",
-        "source_name": "The Star Business",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/19/seb-secures-rm655mil-data-centre-contract",
-        "caution": "Counterparty is SEB's major shareholder (related party).",
-        "deal_type": "loa",
-        "binding": true,
-        "value_rm": 65500000,
-        "counterparty": "MIE Industrial Sdn Bhd"
+        "value_rm": 119900000,
+        "counterparty": "UEM Sunrise, Paramount Group, Mah Sing Group"
       },
       {
         "company": "KJTS Group Bhd",
         "stock_code": "KJTS",
         "category": "contract",
-        "headline": "KJTS bags RM48 million mechanical works subcontract for Port Dickson data centre",
-        "summary": "Subcontract from Gamuda Engineering Sdn Bhd for mechanical works on a hyperscale data centre for a US-based tech multinational. Phase 1 completion 22 Oct 2027, Phase 2 on 21 Jan 2028.",
-        "date": "2026-11-19",
+        "headline": "KJTS wins RM48 million hyperscale data centre mechanical works subcontract",
+        "summary": "EPCC mechanical works subcontract from Gamuda Engineering for a hyperscale data centre in Port Dickson for a US-based multinational tech company. Kenanga Research kept 'outperform' with a higher target price of RM1.68.",
+        "date": "2026-11-23",
         "source_name": "The Star Business",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/19/kjts-bags-rm48mil-mechanical-works-contract-for-port-dickson-data-centre",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/23/contract-win-to-bolster-kjts-groups-outlook",
         "caution": null,
         "deal_type": "contract",
         "binding": true,
@@ -54,50 +39,64 @@
     ],
     "positive": [
       {
-        "company": "Sunway Healthcare Holdings Bhd",
-        "stock_code": "SUNMED",
-        "category": "positive",
-        "headline": "Sunway Healthcare 3Q net profit jumps 59% to RM95.17 million",
-        "summary": "Net profit rose to RM95.17m from RM59.69m; revenue up to RM737.44m from RM593.13m on higher patient volumes and new hospitals. Nine-month net profit RM206.66m.",
-        "date": "2026-11-20",
-        "source_name": "The Star Business",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/20/sunway-healthcare-posts-quarterly-profit-jump",
-        "caution": null
-      },
-      {
         "company": "Petronas Gas Bhd",
         "stock_code": "PETGAS",
         "category": "positive",
-        "headline": "PetGas 3Q net profit rises to RM630.54 million, 18 sen dividend",
-        "summary": "Net profit RM630.54m vs RM444.23m a year earlier; revenue slightly lower at RM1.61bn. Third interim dividend of 18 sen, ex-date 9 Dec, payable 23 Dec 2026.",
+        "headline": "PetGas 3Q net profit jumps to RM630.54 million, declares 18 sen dividend",
+        "summary": "3Q26 net profit RM630.54m vs RM444.23m a year earlier on slightly lower revenue of RM1.61bn. Third interim dividend of 18 sen per share, ex-date 9 Dec 2026, payable 23 Dec 2026.",
         "date": "2026-11-20",
         "source_name": "The Star Business",
         "source_url": "https://www.thestar.com.my/business/business-news/2026/11/20/petgas-3q-earnings-up-to-rm63054mil",
         "caution": null
       },
       {
-        "company": "Sunway Construction Group Bhd",
-        "stock_code": "SUNCON",
+        "company": "THMY Holdings Bhd",
+        "stock_code": "THMY",
         "category": "positive",
-        "headline": "SunCon 3Q net profit up 25% to RM105.1 million, 7.9 sen dividend",
-        "summary": "Net profit up 25% to RM105.1m despite 26% lower revenue (RM1.07bn); order book at record RM12.45bn. Third interim dividend 7.9 sen, ex-date 9 Dec, payable 17 Dec 2026.",
+        "headline": "THMY posts record RM11.59 million quarterly net profit",
+        "summary": "2QFY27 net profit RM11.59m vs RM3.75m a year earlier on revenue of RM37.42m (RM14.14m). 1HFY27 profit RM17.81m already exceeds all of the previous financial year.",
         "date": "2026-11-20",
         "source_name": "The Star Business",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/20/suncons-3q26-net-profit-up-25-to-rm1051mil",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/20/thmy-achieves-record-net-profit-of-rm1159mil-in-2qfy27",
         "caution": null
       },
       {
-        "company": "Sports Toto Bhd",
-        "stock_code": "SPTOTO",
+        "company": "Sunway Construction Group Bhd",
+        "stock_code": "SUNCON",
         "category": "positive",
-        "headline": "Sports Toto 1Q net profit rises 19.4% to RM26.4 million",
-        "summary": "Pre-tax profit up 3% to RM46.4m as H.R. Owen narrowed losses; revenue down 5.9% to RM1.41bn. First interim dividend 2 sen, ex 30 Dec, payable 15 Jan 2027.",
-        "date": "2026-11-19",
+        "headline": "SunCon 3Q26 net profit up 25% to RM105.1 million",
+        "summary": "3Q26 net profit rose 25.4% year-on-year to RM105.1m, underpinned by a more favourable construction project mix.",
+        "date": "2026-11-20",
         "source_name": "The Star Business",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/19/sports-toto-net-profit-rises-194-in-first-quarter",
-        "caution": null
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/20/trading-ideas-sag-kjts-pos-nuenergy-tropicana-capital-a-mmag-ynhp-mnrb-petgas-suncon-sunway-healthcare-celcomdigi-ytl-ytl-power-hap-seng-malayan-cement",
+        "caution": "Figure taken from The Star's 'Trading ideas' roundup of the same day."
       }
     ],
-    "negative": []
+    "negative": [
+      {
+        "company": "Hap Seng Consolidated Bhd",
+        "stock_code": "HAPSENG",
+        "category": "negative",
+        "headline": "Hap Seng 3Q net profit halves, down 52.5% to RM71.8 million",
+        "summary": "3QFY26 net profit fell 52.5% year-on-year to RM71.8m, mainly on weaker property earnings from lower development sales and no land sales.",
+        "date": "2026-11-20",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/20/trading-ideas-sag-kjts-pos-nuenergy-tropicana-capital-a-mmag-ynhp-mnrb-petgas-suncon-sunway-healthcare-celcomdigi-ytl-ytl-power-hap-seng-malayan-cement",
+        "caution": "Figure taken from The Star's 'Trading ideas' roundup of the same day.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "Velesto Energy Bhd",
+        "stock_code": "VELESTO",
+        "category": "negative",
+        "headline": "Velesto 3Q net profit slides to RM20.61 million from RM50.16 million",
+        "summary": "3Q26 net profit under half the year-ago level as revenue fell to RM217.24m from RM240.13m on lower average daily charter rates. Orderbook RM1.1bn.",
+        "date": "2026-11-20",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/20/velesto039s-3q-net-profit-slides-to-rm2061mil-amid-weaker-revenue",
+        "caution": null,
+        "negative_type": "earnings_decline"
+      }
+    ]
   }
 }
