@@ -1,0 +1,205 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-11-25",
+  "updated_at": "2026-11-25T09:00:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Greatech Technology Bhd",
+        "stock_code": "GREATEC",
+        "category": "contract",
+        "headline": "Greatech to buy two Penang industrial complexes for RM153 million",
+        "summary": "Subsidiary Greatech Integration signed two sale and purchase agreements for Mill 1 (RM63m) and Mill 3 (RM90m) in Bayan Lepas FIZ to expand capacity; funded internally.",
+        "date": "2026-11-25",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/25/greatech-to-buy-rm153mil-penang-industrial-complexes",
+        "caution": "Signed SPAs; completion subject to Penang Development Corporation/state consents (expected 1H2027).",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 153000000,
+        "counterparty": "Penfabric Sdn Bhd (Toray Industries unit)"
+      },
+      {
+        "company": "Berjaya Food Bhd",
+        "stock_code": "BJFOOD",
+        "category": "contract",
+        "headline": "Berjaya Food forms JV with two UAE firms to take over Kenny Rogers Roasters Malaysia",
+        "summary": "Unit Berjaya Roasters signed a JV and shareholders' agreement; JV (capital RM8.64m) assumes operations of the loss-making chain; Berjaya Food keeps 5% and expects RM4.51m disposal gain.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827133",
+        "caution": "Berjaya Food cedes control; no shareholder or regulatory approval needed.",
+        "deal_type": "jv",
+        "binding": true,
+        "value_rm": 8640000,
+        "counterparty": "Samaya Food Investments LLC, Vertix Holdings LLC and Nabil Shaukat Butt"
+      },
+      {
+        "company": "Exsim Hospitality Bhd",
+        "stock_code": "EXSIMHB",
+        "category": "contract",
+        "headline": "Exsim Hospitality wins RM33.16 million KL Eco City project adviser contract",
+        "summary": "Unit Exsim Concepto awarded contract to advise on residential tower three at KL Eco City; runs until tower completion and account finalisation incl. defect rectification.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827118",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 33160000,
+        "counterparty": "KL Eco City Sdn Bhd"
+      },
+      {
+        "company": "Sum Technology Bhd",
+        "stock_code": "SUM",
+        "category": "contract",
+        "headline": "Sum Technology bags RM48 million data centre M&E subcontract",
+        "summary": "Subcontract for mechanical, electrical, process utilities and firefighting works at a Selangor data centre, awarded to Sum Technic on 16 Nov.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827094",
+        "caution": "Customer undisclosed (NDA); start and completion dates not yet finalised.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 48000000,
+        "counterparty": "Undisclosed data centre owner/main contractor"
+      },
+      {
+        "company": "Oriental Kopi Holdings Bhd",
+        "stock_code": "KOPI",
+        "category": "contract",
+        "headline": "Oriental Kopi signs Cambodia franchise deal",
+        "summary": "Territory Franchise Agreement signed 23 Nov with Indochina Food and Beverage for exclusive rights to operate Oriental Kopi outlets across Cambodia; initial term five years from first outlet opening.",
+        "date": "2026-11-25",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/25/cambodia-entry-fuels-oriental-kopis-franchise-deal",
+        "caution": "Franchise fee and royalty amounts not disclosed; franchisee newly incorporated; near-term earnings impact seen minimal by analysts.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": null,
+        "counterparty": "Indochina Food and Beverage Co Ltd"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Kelington Group Bhd",
+        "stock_code": "KGB",
+        "category": "positive",
+        "headline": "Kelington 3Q net profit up 37.6% to record RM56.6 million; declares dividends",
+        "summary": "Record quarterly revenue (RM444.21m, +40.4%); third interim dividend 3 sen plus special 1 sen; order book record RM4.49b.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827092",
+        "caution": null
+      },
+      {
+        "company": "Petronas Chemicals Group Bhd",
+        "stock_code": "PCHEM",
+        "category": "positive",
+        "headline": "Petronas Chemicals swings to RM179 million 3Q profit from RM289 million loss",
+        "summary": "Turnaround on higher selling prices and lower costs; revenue up 12% to RM7.62b.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827011",
+        "caution": "Profit lower quarter-on-quarter; no interim dividend declared."
+      },
+      {
+        "company": "Greatech Technology Bhd",
+        "stock_code": "GREATEC",
+        "category": "positive",
+        "headline": "Greatech 3Q net profit jumps 77% to RM33.6 million on record revenue",
+        "summary": "Revenue up 66% to RM319.66m, driven by data centre, semiconductor and life sciences; order book RM1.98b.",
+        "date": "2026-11-25",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/25/greatech-to-buy-rm153mil-penang-industrial-complexes",
+        "caution": "No dividend declared."
+      },
+      {
+        "company": "Malaysia Marine and Heavy Engineering Holdings Bhd",
+        "stock_code": "MHB",
+        "category": "positive",
+        "headline": "MHB 3Q net profit up 29% to RM36.39 million",
+        "summary": "Revenue up ~36% to RM692.23m; nine-month net profit up over 120% to RM111.27m.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827023",
+        "caution": "No dividend declared."
+      },
+      {
+        "company": "SD Guthrie Bhd",
+        "stock_code": "SDG",
+        "category": "positive",
+        "headline": "SD Guthrie declares 11.5 sen interim dividend (RM795 million)",
+        "summary": "Second interim dividend payable 28 Jan 2027 to holders on 14 Jan; FY2026 declared total 22.68 sen.",
+        "date": "2026-11-24",
+        "source_name": "NST Business",
+        "source_url": "https://www.nst.com.my/business/corporate/2026/11/1584666/sd-guthrie-declares-rm795mil-interim-dividend",
+        "caution": "3Q net profit fell 17.3% y-o-y to RM773m; nine-month profit up 15.6%."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Reservoir Link Energy Bhd",
+        "stock_code": "RL",
+        "category": "negative",
+        "headline": "Auditor flags going-concern doubt at Reservoir Link after RM75.13 million FY2026 loss",
+        "summary": "Crowe Malaysia flagged material uncertainty on going concern; current liabilities exceed current assets by RM2.35m; RM10.03m borrowings in covenant breach.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827104",
+        "caution": "Audit opinion unmodified; director/shareholder support of up to RM10m pledged.",
+        "negative_type": "going_concern"
+      },
+      {
+        "company": "Zetrix AI Bhd",
+        "stock_code": "ZETRIX",
+        "category": "negative",
+        "headline": "Zetrix seeks until Dec 31 to pay FY2025 dividends; remains in sukuk default",
+        "summary": "Bursa rejected its extension request; company in default of RM2b sukuk after missing a RM25m payment; IRB suing for RM353.13m.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827122",
+        "caution": "Company has appealed Bursa's rejection.",
+        "negative_type": "default"
+      },
+      {
+        "company": "Star Media Group Bhd",
+        "stock_code": "STAR",
+        "category": "negative",
+        "headline": "Star Media 3Q net loss widens to RM11.96 million",
+        "summary": "Revenue down 10.3% to RM42.96m on weak advertising demand.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827083",
+        "caution": "Nine-month net profit RM0.82m.",
+        "negative_type": "loss"
+      },
+      {
+        "company": "Cahya Mata Sarawak Bhd",
+        "stock_code": "CMSB",
+        "category": "negative",
+        "headline": "Cahya Mata Sarawak 3Q profit falls 72% to RM9.05 million",
+        "summary": "Higher costs from phosphates plant restart, RM8.4m inventory writedown and higher admin expenses; no dividend.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827113",
+        "caution": "Revenue up ~12%; nine-month net profit up 20.5%.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "Mega First Corporation Bhd",
+        "stock_code": "MFCB",
+        "category": "negative",
+        "headline": "Mega First 3Q net profit falls 18.5% to RM98.57 million",
+        "summary": "Drag from 50% oleochemical JV Edenor, under judicial management after plant shutdown; no dividend.",
+        "date": "2026-11-24",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827126",
+        "caution": null,
+        "negative_type": "earnings_decline"
+      }
+    ]
+  }
+}
