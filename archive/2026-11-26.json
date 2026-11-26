@@ -1,0 +1,274 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-11-26",
+  "updated_at": "2026-11-26T09:00:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Vantris Energy Bhd",
+        "stock_code": "VANTNRG",
+        "category": "contract",
+        "headline": "Vantris Energy bags RM475m PETRONAS Carigali offshore work orders",
+        "summary": "Unit VTEB Offshore accepted work orders (Aug 5 and Oct 6) under an existing contract for transportation and installation of offshore facilities; works run until 4QFY2028 (quarter ending Jan 31, 2028).",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/vantris-secures-petronas-work-orders",
+        "caution": "One work order includes optional scopes PETRONAS Carigali may exercise at its discretion.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 475000000,
+        "counterparty": "PETRONAS Carigali Sdn Bhd"
+      },
+      {
+        "company": "Steel Hawk Bhd",
+        "stock_code": "HAWK",
+        "category": "contract",
+        "headline": "Steel Hawk bags three Perak housing EPCC jobs worth RM57.68m",
+        "summary": "Unit Steel Hawk Engineering won three EPCC contracts: RM21.46m (Forthright Property, Laman Angsana, Kampar), RM20.66m (Mimbar Nusantara, Astana Impian, Malim Nawar) and RM15.56m (Forte Emerald, Astana Chemor Phase 2).",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827326",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 57680000,
+        "counterparty": "Forthright Property, Mimbar Nusantara Holdings, Forte Emerald (Sdn Bhd)"
+      },
+      {
+        "company": "Greatech Technology Bhd",
+        "stock_code": "GREATEC",
+        "category": "contract",
+        "headline": "Greatech to buy two Penang industrial complexes for RM153m",
+        "summary": "Agreed to buy two industrial complexes in Bayan Lepas, Penang to expand capacity; funded by internal funds.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827142",
+        "caution": "Reported in The Edge's Nov 25 news recap; completion details not verified.",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 153000000,
+        "counterparty": "Penfabric Sdn Bhd (Toray Industries unit)"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Kuala Lumpur Kepong Bhd",
+        "stock_code": "KLK",
+        "category": "positive",
+        "headline": "KLK 4Q net profit surges nearly sixfold to RM550m, 40 sen dividend",
+        "summary": "4QFY2026 net profit RM549.58m vs RM95.96m, highest in over four years; revenue +19.7% to RM7.54b; final dividend 40 sen.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827280",
+        "caution": null
+      },
+      {
+        "company": "Batu Kawan Bhd",
+        "stock_code": "BKAWAN",
+        "category": "positive",
+        "headline": "Batu Kawan posts record 4Q profit of RM716m, 50 sen dividend",
+        "summary": "4Q net profit RM716.18m vs RM69.34m; revenue +21.1% to RM7.85b; final dividend 50 sen.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827296",
+        "caution": "Includes one-off RM434.16m gain from MKH acquisition; full-year net profit fell 12.3% to RM410.14m."
+      },
+      {
+        "company": "Hengyuan Refining Company Bhd",
+        "stock_code": "HENGYUAN",
+        "category": "positive",
+        "headline": "Hengyuan 3Q profit jumps nearly 27 times to RM558m, 20 sen dividend",
+        "summary": "3Q net profit RM557.95m vs RM21.04m; revenue +51.6% to RM5.48b; second interim dividend 20 sen; 9M profit RM1.68b vs loss of RM332.65m.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827284",
+        "caution": null
+      },
+      {
+        "company": "PPB Group Bhd",
+        "stock_code": "PPB",
+        "category": "positive",
+        "headline": "PPB swings to RM271m 3Q profit from loss on Wilmar contribution",
+        "summary": "3Q net profit RM271.19m vs net loss RM199.55m a year ago as Wilmar share of profit turned to RM213m.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827311",
+        "caution": "Core segments' pre-tax profit fell 36% to RM87m."
+      },
+      {
+        "company": "Ta Ann Holdings Bhd",
+        "stock_code": "TAANN",
+        "category": "positive",
+        "headline": "Ta Ann 3Q profit at four-year high of RM87.4m, 15 sen dividend",
+        "summary": "3Q net profit +16.67% to RM87.4m; revenue +28.9% to RM647.16m; third interim dividend 15 sen (10 sen a year earlier).",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827292",
+        "caution": null
+      },
+      {
+        "company": "Orkim Bhd",
+        "stock_code": "ORKIM",
+        "category": "positive",
+        "headline": "Orkim 3Q net profit jumps 42%, declares 4.6 sen dividend",
+        "summary": "3Q net profit RM18.93m vs RM13.3m; revenue +29.4% to RM94.39m; first interim dividend 4.6 sen.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827283",
+        "caution": null
+      },
+      {
+        "company": "IGB Bhd",
+        "stock_code": "IGBB",
+        "category": "positive",
+        "headline": "IGB 3Q net profit up 21%, declares cash-and-share dividend",
+        "summary": "3Q net profit RM118.02m vs RM97.48m; 7.5 sen cash dividend plus one treasury share per 41 held; 9M profit RM766.66m vs RM261.87m.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827293",
+        "caution": null
+      },
+      {
+        "company": "ITMAX System Bhd",
+        "stock_code": "ITMAX",
+        "category": "positive",
+        "headline": "ITMAX posts record 3Q earnings",
+        "summary": "3Q net profit +29.1% to RM33.04m; revenue +32.7% to RM86.47m; record quarterly results since 2022 listing.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827278",
+        "caution": "No dividend declared."
+      },
+      {
+        "company": "Kelington Group Bhd",
+        "stock_code": "KGB",
+        "category": "positive",
+        "headline": "Kelington 3Q profit hits record RM56.6m, declares special dividend",
+        "summary": "3Q net profit +37.6% to RM56.6m; revenue +40.4%; special dividend 1 sen plus third interim 3 sen; order book RM4.5b.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827142",
+        "caution": "Per The Edge's Nov 25 news recap."
+      },
+      {
+        "company": "Pekat Group Bhd",
+        "stock_code": "PEKAT",
+        "category": "positive",
+        "headline": "Pekat 3Q net profit rises 27%",
+        "summary": "3Q net profit RM13.04m vs RM10.27m; revenue RM177.45m vs RM141.70m, driven by non-solar businesses.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827213",
+        "caution": "No dividend declared."
+      },
+      {
+        "company": "PETRONAS Chemicals Group Bhd",
+        "stock_code": "PCHEM",
+        "category": "positive",
+        "headline": "PETRONAS Chemicals returns to 3Q profit of RM179m",
+        "summary": "3Q net profit RM179m vs net loss RM289m a year earlier; 9M profit RM994m vs loss RM1.39b.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827142",
+        "caution": "Per The Edge's Nov 25 news recap."
+      },
+      {
+        "company": "CIMB Group Holdings Bhd",
+        "stock_code": "CIMB",
+        "category": "positive",
+        "headline": "CIMB declares 5.5 sen special dividend",
+        "summary": "Special dividend of 5.50 sen (RM596m) payable Dec 24, part of RM2b excess-capital return by end-2027.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827214",
+        "caution": "3Q net profit fell nearly 10% to RM1.88b."
+      },
+      {
+        "company": "MBM Resources Bhd",
+        "stock_code": "MBMR",
+        "category": "positive",
+        "headline": "MBM Resources declares 20 sen dividend including 12 sen special",
+        "summary": "Second interim 8 sen plus special 12 sen, payable Dec 24 (about RM78.18m).",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827306",
+        "caution": "3Q net profit fell 5.28% to RM89.49m."
+      },
+      {
+        "company": "SD Guthrie Bhd",
+        "stock_code": "SDG",
+        "category": "positive",
+        "headline": "SD Guthrie surprise second interim dividend of 11.5 sen",
+        "summary": "Declared second interim dividend of 11.5 sen (RM795m), payable Jan 28, 2027; FY2026 dividends declared total 22.68 sen.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827165",
+        "caution": "Dividend declared Tuesday Nov 24; article dated Nov 25."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Capital A Bhd",
+        "stock_code": "CAPITALA",
+        "category": "negative",
+        "headline": "Capital A 3Q profit tumbles 97% to RM21.5m",
+        "summary": "3Q net profit fell 96.9% to RM21.54m from RM695.38m despite revenue +81% to RM811.07m; 9M profit down 97.6%.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827289",
+        "caution": null,
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "Metronic Global Bhd",
+        "stock_code": "METRONIC",
+        "category": "negative",
+        "headline": "Metronic faces trading suspension on Dec 8 over delayed audited accounts",
+        "summary": "Loss-making company cannot issue audited financial statements by the Nov 30 deadline; trading to be suspended from Dec 8; expects to issue by Dec 31.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827328",
+        "caution": "Suspension could be lifted if accounts are issued; company cites an outstanding bank reconciliation discrepancy.",
+        "negative_type": "regulatory"
+      },
+      {
+        "company": "RHB Bank Bhd",
+        "stock_code": "RHB",
+        "category": "negative",
+        "headline": "Bursa reprimands RHB Investment Bank over Capital A/AirAsia X share distribution breaches",
+        "summary": "Bursa Securities publicly reprimanded RHB IB (principal adviser) for mishandling two deadlines; shareholders waited nearly seven weeks for AirAsia X shares.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827277",
+        "caution": "Action is against RHB Investment Bank, a unit of RHB Bank; no fine reported in the article.",
+        "negative_type": "regulatory"
+      },
+      {
+        "company": "Cahya Mata Sarawak Bhd",
+        "stock_code": "CMSB",
+        "category": "negative",
+        "headline": "Cahya Mata Sarawak 3Q profit falls 72%",
+        "summary": "3Q net profit RM9.05m, down 72% y-o-y on phosphate plant restart costs and RM8.4m inventory writedown.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827142",
+        "caution": "Per The Edge's Nov 25 news recap; 9M profit up 20.5%.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "Telekom Malaysia Bhd",
+        "stock_code": "TM",
+        "category": "negative",
+        "headline": "TM 3Q net profit falls 28% on absence of one-off gain",
+        "summary": "3Q net profit RM494.04m vs RM686.27m; 9M profit down 20.8%.",
+        "date": "2026-11-25",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/827276",
+        "caution": "Decline due to prior-year one-off gain and higher tax; 10 sen dividend declared and guidance maintained.",
+        "negative_type": "earnings_decline"
+      }
+    ]
+  }
+}
