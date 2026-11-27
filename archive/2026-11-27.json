@@ -1,0 +1,206 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-11-27",
+  "updated_at": "2026-11-27T09:00:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "AWC Bhd",
+        "stock_code": "AWC",
+        "category": "contract",
+        "headline": "AWC secures RM519.9m government buildings concession",
+        "summary": "Unit Ambang Wira Selatan signed a PPP agreement to manage and maintain federal government buildings in Melaka, Negeri Sembilan and Johor for 10 years (Jan 1, 2027 to Dec 31, 2036), succeeding its existing concession.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/awc-secures-rm5199mil-government-concession",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 519900000,
+        "counterparty": "Government of Malaysia"
+      },
+      {
+        "company": "Vantris Energy Bhd",
+        "stock_code": "VANTNRG",
+        "category": "contract",
+        "headline": "Vantris Energy bags RM475m PETRONAS Carigali offshore work orders",
+        "summary": "Unit VTEB Offshore accepted work orders (Aug 5 and Oct 6, 2026) under an existing contract for transportation and installation of offshore facilities; works run to 4QFY2028 (quarter ending Jan 31, 2028).",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/vantris-secures-petronas-work-orders",
+        "caution": "Value comprises base and optional scopes.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 475000000,
+        "counterparty": "PETRONAS Carigali Sdn Bhd"
+      },
+      {
+        "company": "Steel Hawk Bhd",
+        "stock_code": "HAWK",
+        "category": "contract",
+        "headline": "Steel Hawk bags three Perak housing EPCC jobs worth RM57.68m",
+        "summary": "Unit Steel Hawk Engineering won three EPCC contracts: RM21.46m (Forthright Property, Kampar), RM20.66m (Mimbar Nusantara, Malim Nawar) and RM15.56m (Forte Emerald, Astana Chemor Phase 2); each phase to complete within 12 months.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/steel-hawk-clinches-three-perak-projects",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 57680000,
+        "counterparty": "Forthright Property, Mimbar Nusantara Holdings, Forte Emerald"
+      },
+      {
+        "company": "Pekat Group Bhd",
+        "stock_code": "PEKAT",
+        "category": "contract",
+        "headline": "Pekat bags three more subcontracts for Port Dickson data centre",
+        "summary": "Unit Pekat E&LP secured three subcontracts worth RM43.18m for earthing and lightning protection at a hyperscale data centre in Port Dickson; project total now RM62.91m; completion Jan 2028 to Jan 2029.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/pekat-bags-three-more-contracts-for-pd-data-centre-project",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 43180000,
+        "counterparty": "Unnamed Malaysian engineering and construction contractor"
+      },
+      {
+        "company": "Bintai Kinden Corp Bhd",
+        "stock_code": "BINTAI",
+        "category": "contract",
+        "headline": "Bintai Kinden bags RM25.12m TNB contract",
+        "summary": "Contract for asset replacement and relocation of transformers at the Cenderoh 132/33kV substation in Perak; 730 days to complete. Order book to rise to about RM198.92m.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/bintai-kinden-bags-rm2512mil-tnb-contract",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 25120000,
+        "counterparty": "Tenaga Nasional Bhd"
+      },
+      {
+        "company": "Carimin Petroleum Bhd",
+        "stock_code": "CARIMIN",
+        "category": "contract",
+        "headline": "Carimin to raise Sealink stake to 32.99%",
+        "summary": "Proposes to buy up to 7.68% more of Sealink for about RM14.6m (up to 38 sen/share) via open market and/or direct deals, on top of a 5.82% stake bought in Sept 2026.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/carimin-to-raise-sealink-stake-to-3299",
+        "caution": "Proposal; subject to Carimin shareholders' approval at an EGM.",
+        "deal_type": "acquisition",
+        "binding": false,
+        "value_rm": 14600000,
+        "counterparty": "Sealink"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Press Metal Aluminium Holdings Bhd",
+        "stock_code": "PMETAL",
+        "category": "positive",
+        "headline": "Press Metal 3Q net profit jumps to RM855m",
+        "summary": "3Q net profit rose to RM855.01m from RM563.29m on higher realised metal prices and lower raw material costs; revenue up 25.7% to RM5.12bn.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/press-metal-3q-net-profit-jumps-to-rm855mil",
+        "caution": null
+      },
+      {
+        "company": "Hengyuan Refining Co Bhd",
+        "stock_code": "HENGYUAN",
+        "category": "positive",
+        "headline": "Hengyuan 3Q net profit jumps to RM558m",
+        "summary": "3Q net profit surged to RM557.95m from RM21.04m a year earlier on higher selling prices; revenue up 51.4% to RM5.48bn.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/hengyuan-3q-net-profit-jumps-to-rm558mil",
+        "caution": "Sales volume in the quarter was lower year-on-year."
+      },
+      {
+        "company": "DRB-Hicom Bhd",
+        "stock_code": "DRBHCOM",
+        "category": "positive",
+        "headline": "DRB-Hicom swings to RM101.86m net profit in 3Q",
+        "summary": "Turned around from a RM15.19m net loss a year earlier, helped by mobility, property and banking segments; revenue up 35.4% to RM6.07bn.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/drb-hicom-swings-to-rm10186mil-net-profit-in-3q26",
+        "caution": null
+      },
+      {
+        "company": "NationGate Holdings Bhd",
+        "stock_code": "NATGATE",
+        "category": "positive",
+        "headline": "NationGate 3Q net profit jumps 65.7%",
+        "summary": "3Q net profit up 65.7% to RM20.97m; photonics-related qualification builds started, with mass production expected in 1H2027.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/nationgates-3q-net-profit-jumps-657",
+        "caution": null
+      },
+      {
+        "company": "IJM Corp Bhd",
+        "stock_code": "IJM",
+        "category": "positive",
+        "headline": "IJM quarterly profit more than triples",
+        "summary": "2Q net profit up 254% to RM233.18m; revenue up 43% to RM2.4bn; first interim dividend of 2 sen/share (ex-date Dec 15, 2026).",
+        "date": "2026-11-27",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/ijms-quarterly-profit-more-than-triples",
+        "caution": null
+      },
+      {
+        "company": "Eastern & Oriental Bhd",
+        "stock_code": "E&O",
+        "category": "positive",
+        "headline": "E&O 2Q net profit rises 35% to RM68m",
+        "summary": "2Q net profit up 35.4% to RM68.02m on property development; interim dividend of 1 sen/share payable Jan 19, 2027.",
+        "date": "2026-11-27",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/eos-2q-net-profit-rises-35-to-rm68mil",
+        "caution": null
+      },
+      {
+        "company": "Sime Darby Bhd",
+        "stock_code": "SIME",
+        "category": "positive",
+        "headline": "Sime Darby 1Q net profit up 17% to RM416m",
+        "summary": "1Q FY27 net profit up 17% to RM416m, mainly from UMW property development gains.",
+        "date": "2026-11-27",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/sime-darbys-net-profit-up-by-17-to-rm416mil",
+        "caution": "Revenue fell 7% to RM16.7bn; management expects challenging conditions."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Kuala Lumpur Kepong Bhd",
+        "stock_code": "KLK",
+        "category": "negative",
+        "headline": "KLK slips to FY26 net loss on Synthomer writedown",
+        "summary": "Net loss of RM118.4m for FY26 versus RM817.3m profit a year earlier after a RM1.61bn non-cash impairment on associate Synthomer; pre-tax profit down 53.5%.",
+        "date": "2026-11-26",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/26/klk-slips-to-fy26-net-loss-on-synthomer-writedown",
+        "caution": "Impairment is non-cash; 4Q net profit rose to RM549.6m and a 40 sen final dividend was declared.",
+        "negative_type": "loss"
+      },
+      {
+        "company": "Genting Bhd",
+        "stock_code": "GENTING",
+        "category": "negative",
+        "headline": "Genting falls into 3Q loss with RM161.4m net loss",
+        "summary": "3Q net loss of RM161.4m versus RM30.3m profit a year earlier on lower Ebitda, higher finance costs and smaller JV/associate contribution; 9M net loss RM87.4m. Revenue rose 7.3% to RM8.02bn.",
+        "date": "2026-11-26",
+        "source_name": "NST Business",
+        "source_url": "https://www.nst.com.my/business/corporate/2026/11/1586556/genting-falls-red-q3-rm1614mil-net-loss",
+        "caution": null,
+        "negative_type": "loss"
+      }
+    ]
+  }
+}
