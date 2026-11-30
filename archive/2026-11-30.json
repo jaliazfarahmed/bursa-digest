@@ -1,0 +1,114 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-11-30",
+  "updated_at": "2026-11-30T09:00:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Swift Energy Technology Bhd",
+        "stock_code": "SET",
+        "category": "contract",
+        "headline": "Swift Energy secures RM44.2m in four contracts",
+        "summary": "Subsidiaries received a purchase order from Cummins Sales and Service for 119 sets of 11kV neutral earthing resistors for a data centre, plus three contracts from OceanMight, Johnson Pump (M) and Dialog E&C for offshore oil and gas projects. Deliveries scheduled in 2027; expected to contribute to FY ending Sept 30, 2027.",
+        "date": "2026-11-27",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/swift-energy-secures-rm442mil-in-contracts",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 44210000,
+        "counterparty": "Cummins Sales and Service; OceanMight; Johnson Pump (M); Dialog E&C"
+      },
+      {
+        "company": "Bintai Kinden Corp Bhd",
+        "stock_code": "BINTAI",
+        "category": "contract",
+        "headline": "Bintai Kinden bags RM25.12m TNB transformer contract",
+        "summary": "Contract from Tenaga Nasional for asset replacement and relocation of transformers at the 132/33kV Chenderoh substation in Perak, to be completed within 730 days. Lifts outstanding order book to about RM198.92m.",
+        "date": "2026-11-27",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/bintai-kinden-bags-rm25mil-tnb-contract",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 25120000,
+        "counterparty": "Tenaga Nasional Bhd"
+      }
+    ],
+    "positive": [
+      {
+        "company": "MISC Bhd",
+        "stock_code": "MISC",
+        "category": "positive",
+        "headline": "MISC 3Q net profit jumps to RM961.8m, declares 8 sen dividend",
+        "summary": "Net profit rose to RM961.8m from RM541.8m a year earlier on 40.2% higher revenue of RM3.92bil, driven by tanker rates and offshore/marine projects. Third interim dividend of 8 sen per share, payable Dec 23, 2026.",
+        "date": "2026-11-27",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/misc-records-higher-net-profit-of-rm9618mil-in-3q",
+        "caution": null
+      },
+      {
+        "company": "Axiata Group Bhd",
+        "stock_code": "AXIATA",
+        "category": "positive",
+        "headline": "Axiata returns to black with 3Q net profit of RM35.7m",
+        "summary": "Net profit of RM35.71m versus a net loss of RM27.35m a year ago; revenue up 6.6% to RM3.11bil.",
+        "date": "2026-11-27",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/axiata-returns-to-black-with-3q-net-profit-of-rm3571mil",
+        "caution": "Nine-month net profit is lower (RM352.0m vs RM403.3m); 3Q EBIT fell 30.3% on Linknet goodwill impairment."
+      },
+      {
+        "company": "Petronas Dagangan Bhd",
+        "stock_code": "PETDAG",
+        "category": "positive",
+        "headline": "PetDag declares 25 sen interim dividend",
+        "summary": "Interim dividend of 25 sen per share (RM248.36m), payable Dec 24, 2026; total FY2026 dividends 68 sen so far.",
+        "date": "2026-11-27",
+        "source_name": "Bernama",
+        "source_url": "https://www.bernama.com/en/news.php?id=2640366",
+        "caution": "3Q net profit fell 22% to RM218.5m on refinery turnaround import costs."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Genting Bhd",
+        "stock_code": "GENTING",
+        "category": "negative",
+        "headline": "Genting swings to RM161.4m net loss in 3Q",
+        "summary": "Net loss of RM161.4m versus a RM30.3m profit a year earlier despite revenue up 7.3% to RM8.02bil; adjusted Ebitda down 19.9% to RM1.73bil.",
+        "date": "2026-11-27",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/genting-3q-revenue-rises-on-leisure-plantation-gains",
+        "caution": null,
+        "negative_type": "loss"
+      },
+      {
+        "company": "Bintulu Port Holdings Bhd",
+        "stock_code": "BIPORT",
+        "category": "negative",
+        "headline": "Bintulu Port 3Q net profit halves to RM15.9m",
+        "summary": "Net profit fell 50.8% to RM15.87m from RM32.22m on higher operating expenditure and lower non-operating income; declared 4 sen dividend.",
+        "date": "2026-11-27",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/11/27/bintulu-ports-3q-net-profit-halves-declares-4-sen-dividend",
+        "caution": null,
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "Bintulu Port Holdings Bhd",
+        "stock_code": "BIPORT",
+        "category": "negative",
+        "headline": "Bintulu Port flags RM147.9m potential investment loss, mulls legal action",
+        "summary": "NAV of two AmanahRaya unit trust funds fell sharply (about 32.3% and 25.75%), cutting carrying value by an estimated RM147.91m; company considering legal action to recover losses.",
+        "date": "2026-11-27",
+        "source_name": "Business Today",
+        "source_url": "https://www.businesstoday.com.my/2026/11/27/bintulu-port-faces-potential-investment-loss-of-rm147-million-mulls-legal-action/",
+        "caution": "Estimated non-cash fair-value loss expected in 4Q2026; not yet realised.",
+        "negative_type": "loss"
+      }
+    ]
+  }
+}
