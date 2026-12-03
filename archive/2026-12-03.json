@@ -1,0 +1,116 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-03",
+  "updated_at": "2026-12-03T09:00:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Gamuda Bhd",
+        "stock_code": "GAMUDA",
+        "category": "contract",
+        "headline": "Gamuda bags RM2.09bil Sydney Metro West Pyrmont station project",
+        "summary": "Award from Sydney Metro to design and build the Pyrmont integrated station development, including property development rights above the station, to be undertaken via a consortium.",
+        "date": "2026-12-03",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/gamuda-bags-sydney-contract-worth-rm2bil",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 2090000000,
+        "counterparty": "Sydney Metro"
+      },
+      {
+        "company": "Cypark Resources Bhd",
+        "stock_code": "CYPARK",
+        "category": "contract",
+        "headline": "Cypark secures RM250mil solar EPCC contract",
+        "summary": "Letter of award for EPCC of a 99.99MWac solar plant in Pasir Panjang, Port Dickson under LSS Petra 5+. Order book now about RM2.65bil.",
+        "date": "2026-12-02",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/02/cypark-secures-rm250mil-solar-epcc-contract",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 250000000,
+        "counterparty": "SunPark (Pasir Panjang) Sdn Bhd"
+      },
+      {
+        "company": "Solarvest Holdings Bhd",
+        "stock_code": "SLVEST",
+        "category": "contract",
+        "headline": "Solarvest inks 20-year solar PPA for 114MWac Negri Sembilan facility",
+        "summary": "51%-owned VASB signed a 20-year PPA to build and operate a 114MWac solar plant plus battery storage; commercial operation expected by end-2029, with two 5-year extension options.",
+        "date": "2026-12-03",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/solarvest-inks-20-year-solar-agreement",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": null,
+        "counterparty": "Unnamed US-based multinational technology company"
+      },
+      {
+        "company": "EA Holdings Bhd",
+        "stock_code": "EAH",
+        "category": "contract",
+        "headline": "EA Holdings bags RM59m IRB mainframe upgrade contract",
+        "summary": "Unit EASS won a RM59.14m contract for mainframe system upgrade at IRB data centres; completion in six months, then a three-year extension for licensing and maintenance.",
+        "date": "2026-12-03",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/article/ea-bags-rm59m-government-contract",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 59140000,
+        "counterparty": "Inland Revenue Board of Malaysia"
+      },
+      {
+        "company": "LAC Med Bhd",
+        "stock_code": "LACMED",
+        "category": "contract",
+        "headline": "LAC Med wins RM24.7mil MOH cardiac diagnostics contract",
+        "summary": "Contract to deploy two invasive cardiac labs at a public hospital in Serdang. Order book rises to RM334.1mil as at Nov 30.",
+        "date": "2026-12-03",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/lac-med-wins-rm25mil-govt-project",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 24700000,
+        "counterparty": "Health Ministry (MOH)"
+      },
+      {
+        "company": "AWC Bhd",
+        "stock_code": "AWC",
+        "category": "contract",
+        "headline": "AWC bags RM8.36mil ECRL maintenance contract",
+        "summary": "Letter of award for inspection and minor repair works on ECRL buildings, water supply and drainage equipment; two-year service period from Dec 2, 2026.",
+        "date": "2026-12-03",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/awc-bags-rm836mil-ecrl-contract",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 8360984,
+        "counterparty": "ECRL Operation Sdn Bhd"
+      }
+    ],
+    "positive": [],
+    "negative": [
+      {
+        "company": "Astro Malaysia Holdings Bhd",
+        "stock_code": "ASTRO",
+        "category": "negative",
+        "headline": "Astro falls into the red with RM6.30mil Q3 net loss",
+        "summary": "Net loss of RM6.30mil in 3Q ended Oct 31, 2026 versus RM9.19mil profit a year earlier; revenue fell to RM628.24mil from RM695.62mil on lower subscription revenue.",
+        "date": "2026-12-03",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/astro-falls-into-the-red-in-the-third-quarter",
+        "caution": null,
+        "negative_type": "loss"
+      }
+    ]
+  }
+}
