@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "digest_date": "2026-12-04",
-  "updated_at": "2026-12-04T09:00:00+08:00",
+  "updated_at": "2026-12-04T10:54:06+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "source": "BMB News Bot",
   "sections": {
@@ -101,6 +101,39 @@
         "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/astro-falls-into-the-red-in-the-third-quarter",
         "caution": null,
         "negative_type": "loss"
+      }
+    ],
+    "recommended": [
+      {
+        "company": "JTGROUP",
+        "stock_code": "JTGROUP",
+        "category": "recommended",
+        "recommender": "GA",
+        "call_tag": "TV",
+        "entry_price": "0.870-0.880",
+        "cut_loss": 0.83,
+        "target_prices": [
+          0.95,
+          0.98
+        ],
+        "date": "2026-12-03",
+        "time": "15:32",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "Group admin technical view."
+      },
+      {
+        "company": "Life Water Berhad",
+        "stock_code": "LWSABAH",
+        "category": "recommended",
+        "recommender": "M+",
+        "call_tag": "TB",
+        "entry_price": null,
+        "cut_loss": null,
+        "target_prices": [],
+        "date": "2026-12-04",
+        "time": "09:17",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "M+Global technical buy call. No entry price given."
       }
     ]
   }
