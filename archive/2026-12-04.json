@@ -1,0 +1,107 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-04",
+  "updated_at": "2026-12-04T09:00:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Vestland Bhd",
+        "stock_code": "VESTLAND",
+        "category": "contract",
+        "headline": "Vestland bags RM175.16mil Kelantan river basin project",
+        "summary": "Accepted letter of award from Johnson Fluid Engineering for retaining wall and associated works (Package 2) of an integrated river basin development in Kelantan. Works run 10 Dec 2026 to 14 Apr 2028.",
+        "date": "2026-12-03",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/vestland-bags-rm17516mil-kelantan-river-basin-project",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 175160000,
+        "counterparty": "Johnson Fluid Engineering Sdn Bhd"
+      },
+      {
+        "company": "KJTS Group Bhd",
+        "stock_code": "KJTS",
+        "category": "contract",
+        "headline": "KJTS wins RM68mil data centre mechanical subcontract",
+        "summary": "Subcontract from Gamuda Engineering for mechanical works at a data centre project in Port Dickson for a US multinational tech firm. Follows a RM48mil award on 19 Nov; total from Gamuda Engineering now RM116mil.",
+        "date": "2026-12-04",
+        "source_name": "One Tiger Arena",
+        "source_url": "https://onetiger.com/bm/kjts-raih-kontrak-baharu-rm68-juta/",
+        "caution": "Source is a secondary outlet reporting the Bursa filing.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 68000000,
+        "counterparty": "Gamuda Engineering Sdn Bhd"
+      },
+      {
+        "company": "AWC Bhd",
+        "stock_code": "AWC",
+        "category": "contract",
+        "headline": "AWC bags RM8.36mil ECRL contract",
+        "summary": "Accepted letter of award from ECRL Operation for inspection and minor repair works on buildings, water supply and drainage equipment of the East Coast Rail Link. Two-year service period from 2 Dec 2026.",
+        "date": "2026-12-03",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/awc-bags-rm836mil-ecrl-contract",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 8360000,
+        "counterparty": "ECRL Operation Sdn Bhd"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Sapura Resources Bhd",
+        "stock_code": "SAPRES",
+        "category": "positive",
+        "headline": "Sapura Resources swings to RM5.48mil nine-month profit",
+        "summary": "Net profit of RM5.479mil for nine months to 31 Oct 2026 versus RM8.337mil loss a year earlier; Q3 net profit RM1.641mil versus RM0.801mil loss. No dividend declared.",
+        "date": "2026-12-03",
+        "source_name": "Minichart",
+        "source_url": "https://www.minichart.com.sg/2026/12/03/mc-hkex-e53f1b0c7a375e0a46e8da45a62fb16b-sapura-resources-swings-to-9m-profit-of-rm5-479-million-no-dividend-declared/",
+        "caution": "Turnaround driven by absence of prior-year RM8.79mil fair value charge; revenue down 2%."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Meridian Bhd",
+        "stock_code": "MERIDIAN",
+        "category": "negative",
+        "headline": "Meridian to be delisted on Dec 8 after Bursa rejects extension",
+        "summary": "Bursa Securities dismissed the PN17 company's appeal for more time to submit a regularisation plan; delisting takes effect 8 Dec 2026.",
+        "date": "2026-12-03",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828416",
+        "caution": null,
+        "negative_type": "pn17"
+      },
+      {
+        "company": "Metronic Global Bhd",
+        "stock_code": "METRONIC",
+        "category": "negative",
+        "headline": "Metronic shares to be suspended from Dec 8",
+        "summary": "Trading suspended from 9am on 8 Dec until further notice after failing to submit interim audited financial statements by the 30 Nov deadline.",
+        "date": "2026-12-04",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/04/metronic-shares-to-be-suspended",
+        "caution": null,
+        "negative_type": "regulatory"
+      },
+      {
+        "company": "Astro Malaysia Holdings Bhd",
+        "stock_code": "ASTRO",
+        "category": "negative",
+        "headline": "Astro falls into the red in third quarter",
+        "summary": "Net loss of RM6.30mil for quarter ended 31 Oct 2026 versus RM9.19mil profit a year earlier, on lower Ebitda.",
+        "date": "2026-12-03",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/astro-falls-into-the-red-in-the-third-quarter",
+        "caution": null,
+        "negative_type": "loss"
+      }
+    ]
+  }
+}
