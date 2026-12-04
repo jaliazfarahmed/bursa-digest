@@ -20,7 +20,7 @@ Top-level object in `digest.json`:
 | `updated_at` | When this file was last written (ISO 8601 with `+08:00`). |
 | `timezone` | Always `Asia/Kuala_Lumpur`. |
 | `source` | Always `BMB News Bot`. |
-| `sections` | Three arrays: `contract`, `positive`, `negative`. |
+| `sections` | Four arrays: `contract`, `positive`, `negative`, `recommended`. |
 
 Every item has:
 
@@ -62,3 +62,22 @@ From the repo directory, replace `digest.json` with the new file, then run:
 ```
 
 The script validates the JSON, copies it to `archive/<digest_date>.json`, commits, and pushes to `main`.
+
+Recommended items (`sections.recommended`) are buy calls from the Telegram channel R369 (Remisier Zahid), for the digest date and the previous day. Each has:
+
+| Field | Description |
+| --- | --- |
+| `company` | Company name, or the short name if the post shows only that. |
+| `stock_code` | Bursa short name. |
+| `category` | Always `recommended`. |
+| `recommender` | `M+` (M+ Global) or `GA` (group admin). |
+| `call_tag` | `TB` technical buy, `TV` technical view, `MB` maintain buy, `B` buy. |
+| `entry_price` | Entry price or range as text, or `null` if not given. |
+| `cut_loss` | Cut-loss price, or `null`. |
+| `target_prices` | List of target prices. Empty if none given. |
+| `date` | Post date (`YYYY-MM-DD`). |
+| `time` | Post time (`HH:MM`, Malaysia time). |
+| `source_name` | Telegram channel name. |
+| `note` | Short note, or `null`. |
+
+`MB` (maintain buy) is not a different rating from `B` (buy). It means M+ already had a Buy on the stock and is keeping it.
