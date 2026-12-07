@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "digest_date": "2026-12-07",
-  "updated_at": "2026-12-07T09:00:00+08:00",
+  "updated_at": "2026-12-08T01:05:00+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "source": "BMB News Bot",
   "sections": {
@@ -65,6 +65,23 @@
       }
     ],
     "recommended": [
+      {
+        "company": "Top Glove Corporation Bhd",
+        "stock_code": "TOPGLOV",
+        "category": "recommended",
+        "recommender": "GA",
+        "call_tag": "TV",
+        "entry_price": "0.900-0.910",
+        "cut_loss": 0.85,
+        "target_prices": [
+          0.96,
+          1.0
+        ],
+        "date": "2026-12-07",
+        "time": "09:20",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "Group admin technical view. Quarterly results not yet released; expected next week."
+      },
       {
         "company": "Life Water Berhad",
         "stock_code": "LWSABAH",
