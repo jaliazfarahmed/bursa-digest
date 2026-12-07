@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-07",
+  "updated_at": "2026-12-07T09:00:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "WCT Holdings Bhd",
+        "stock_code": "WCT",
+        "category": "contract",
+        "headline": "WCT bags RM388.4 mil contract to build additional NSE lane in Johor",
+        "summary": "Wholly owned subsidiary WCT Bhd accepted a letter of acceptance from Projek Lebuhraya Usahasama Bhd (PLUS) for Phase 3 of the North-South Expressway additional-lane project (Simpang Renggam to Machap, Yong Peng Utara–Senai Utara). Works start Dec 22, 2026 and take 36 months (to about Dec 2029).",
+        "date": "2026-12-04",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828522",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 388410000,
+        "counterparty": "Projek Lebuhraya Usahasama Bhd (PLUS)"
+      },
+      {
+        "company": "QL Resources Bhd",
+        "stock_code": "QL",
+        "category": "contract",
+        "headline": "QL Resources awards RM333 mil contract for RM1.3 bil Perak food park expansion",
+        "summary": "QL Foods Sdn Bhd (wholly owned subsidiary) issued a letter of award to Rimarisan Sdn Bhd for Phase 1 Package 5 of QL InnoFood Park, Hutan Melintang, Perak (roads, cold room, warehouse, two production plants, boiler houses, effluent centre). Construction to begin Dec 22, 2026; park adds ~130,000 tonnes annual capacity as part of a RM1.3 bil, 10-year build-out.",
+        "date": "2026-12-04",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828523",
+        "caution": "QL is the awarder (capex for its own expansion), not a revenue-generating win; contract duration not stated, works start Dec 22, 2026.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 332888000,
+        "counterparty": "Rimarisan Sdn Bhd"
+      }
+    ],
+    "positive": [],
+    "negative": [
+      {
+        "company": "Zetrix AI Bhd",
+        "stock_code": "ZETRIX",
+        "category": "negative",
+        "headline": "Zetrix AI raises RM15.86 mil through employee share options amid mounting financial woes",
+        "summary": "Zetrix AI has defaulted on its RM2 bil sukuk, owes RM314 mil to the Road Transport Department and faces a RM353.1 mil IRB tax demand. It delayed dividend payments (RM105.2 mil unpaid as at Nov 23; now to pay by Dec 31, 2026) and cancelled its first interim dividend. 3Q net profit fell 34.4% to RM144.5 mil; cash fell to RM194.1 mil from RM533.1 mil.",
+        "date": "2026-12-04",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828505",
+        "caution": "Headline is about an ESOS fund raise; negative classification rests on the sukuk default and related problems summarised in the article.",
+        "negative_type": "default"
+      },
+      {
+        "company": "Hektar REIT",
+        "stock_code": "HEKTAR",
+        "category": "negative",
+        "headline": "Hektar REIT's manager reiterates denial of RM1.71 bil claims by school operator",
+        "summary": "KYSA Education Sdn Bhd, operator of Kolej Yayasan Saad (Melaka), filed a civil suit at the KL High Court naming Hektar REIT's trustee and manager among 10 defendants, seeking to void master lease agreements (2023, 2025) and a 2024 novation agreement, and claiming RM1.71 bil in alleged losses (exceeds REIT total assets of RM1.53 bil). The manager says the claims are without merit and will vigorously defend; financial impact cannot be quantified.",
+        "date": "2026-12-04",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828541",
+        "caution": "Contested claims only; not a judgement or admission of liability.",
+        "negative_type": "legal"
+      }
+    ],
+    "recommended": [
+      {
+        "company": "Life Water Berhad",
+        "stock_code": "LWSABAH",
+        "category": "recommended",
+        "recommender": "M+",
+        "call_tag": "TB",
+        "entry_price": null,
+        "cut_loss": null,
+        "target_prices": [],
+        "date": "2026-12-04",
+        "time": "09:17",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "Technical buy call by M+Global Research Team; no entry price, cut-loss or target given in the post."
+      }
+    ]
+  }
+}

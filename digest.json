@@ -1,126 +1,70 @@
 {
   "version": "1.0",
-  "digest_date": "2026-12-04",
-  "updated_at": "2026-12-04T10:54:06+08:00",
+  "digest_date": "2026-12-07",
+  "updated_at": "2026-12-07T09:00:00+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "source": "BMB News Bot",
   "sections": {
     "contract": [
       {
-        "company": "Vestland Bhd",
-        "stock_code": "VESTLAND",
+        "company": "WCT Holdings Bhd",
+        "stock_code": "WCT",
         "category": "contract",
-        "headline": "Vestland bags RM175.16mil Kelantan river basin project",
-        "summary": "Accepted letter of award from Johnson Fluid Engineering for retaining wall and associated works (Package 2) of an integrated river basin development in Kelantan. Works run 10 Dec 2026 to 14 Apr 2028.",
-        "date": "2026-12-03",
-        "source_name": "The Star",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/vestland-bags-rm17516mil-kelantan-river-basin-project",
+        "headline": "WCT bags RM388.4 mil contract to build additional NSE lane in Johor",
+        "summary": "Wholly owned subsidiary WCT Bhd accepted a letter of acceptance from Projek Lebuhraya Usahasama Bhd (PLUS) for Phase 3 of the North-South Expressway additional-lane project (Simpang Renggam to Machap, Yong Peng Utara–Senai Utara). Works start Dec 22, 2026 and take 36 months (to about Dec 2029).",
+        "date": "2026-12-04",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828522",
         "caution": null,
         "deal_type": "loa",
         "binding": true,
-        "value_rm": 175160000,
-        "counterparty": "Johnson Fluid Engineering Sdn Bhd"
+        "value_rm": 388410000,
+        "counterparty": "Projek Lebuhraya Usahasama Bhd (PLUS)"
       },
       {
-        "company": "KJTS Group Bhd",
-        "stock_code": "KJTS",
+        "company": "QL Resources Bhd",
+        "stock_code": "QL",
         "category": "contract",
-        "headline": "KJTS wins RM68mil data centre mechanical subcontract",
-        "summary": "Subcontract from Gamuda Engineering for mechanical works at a data centre project in Port Dickson for a US multinational tech firm. Follows a RM48mil award on 19 Nov; total from Gamuda Engineering now RM116mil.",
+        "headline": "QL Resources awards RM333 mil contract for RM1.3 bil Perak food park expansion",
+        "summary": "QL Foods Sdn Bhd (wholly owned subsidiary) issued a letter of award to Rimarisan Sdn Bhd for Phase 1 Package 5 of QL InnoFood Park, Hutan Melintang, Perak (roads, cold room, warehouse, two production plants, boiler houses, effluent centre). Construction to begin Dec 22, 2026; park adds ~130,000 tonnes annual capacity as part of a RM1.3 bil, 10-year build-out.",
         "date": "2026-12-04",
-        "source_name": "One Tiger Arena",
-        "source_url": "https://onetiger.com/bm/kjts-raih-kontrak-baharu-rm68-juta/",
-        "caution": "Source is a secondary outlet reporting the Bursa filing.",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828523",
+        "caution": "QL is the awarder (capex for its own expansion), not a revenue-generating win; contract duration not stated, works start Dec 22, 2026.",
         "deal_type": "contract",
         "binding": true,
-        "value_rm": 68000000,
-        "counterparty": "Gamuda Engineering Sdn Bhd"
-      },
-      {
-        "company": "AWC Bhd",
-        "stock_code": "AWC",
-        "category": "contract",
-        "headline": "AWC bags RM8.36mil ECRL contract",
-        "summary": "Accepted letter of award from ECRL Operation for inspection and minor repair works on buildings, water supply and drainage equipment of the East Coast Rail Link. Two-year service period from 2 Dec 2026.",
-        "date": "2026-12-03",
-        "source_name": "The Star",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/awc-bags-rm836mil-ecrl-contract",
-        "caution": null,
-        "deal_type": "loa",
-        "binding": true,
-        "value_rm": 8360000,
-        "counterparty": "ECRL Operation Sdn Bhd"
+        "value_rm": 332888000,
+        "counterparty": "Rimarisan Sdn Bhd"
       }
     ],
-    "positive": [
-      {
-        "company": "Sapura Resources Bhd",
-        "stock_code": "SAPRES",
-        "category": "positive",
-        "headline": "Sapura Resources swings to RM5.48mil nine-month profit",
-        "summary": "Net profit of RM5.479mil for nine months to 31 Oct 2026 versus RM8.337mil loss a year earlier; Q3 net profit RM1.641mil versus RM0.801mil loss. No dividend declared.",
-        "date": "2026-12-03",
-        "source_name": "Minichart",
-        "source_url": "https://www.minichart.com.sg/2026/12/03/mc-hkex-e53f1b0c7a375e0a46e8da45a62fb16b-sapura-resources-swings-to-9m-profit-of-rm5-479-million-no-dividend-declared/",
-        "caution": "Turnaround driven by absence of prior-year RM8.79mil fair value charge; revenue down 2%."
-      }
-    ],
+    "positive": [],
     "negative": [
       {
-        "company": "Meridian Bhd",
-        "stock_code": "MERIDIAN",
+        "company": "Zetrix AI Bhd",
+        "stock_code": "ZETRIX",
         "category": "negative",
-        "headline": "Meridian to be delisted on Dec 8 after Bursa rejects extension",
-        "summary": "Bursa Securities dismissed the PN17 company's appeal for more time to submit a regularisation plan; delisting takes effect 8 Dec 2026.",
-        "date": "2026-12-03",
-        "source_name": "The Edge Malaysia",
-        "source_url": "https://theedgemalaysia.com/node/828416",
-        "caution": null,
-        "negative_type": "pn17"
-      },
-      {
-        "company": "Metronic Global Bhd",
-        "stock_code": "METRONIC",
-        "category": "negative",
-        "headline": "Metronic shares to be suspended from Dec 8",
-        "summary": "Trading suspended from 9am on 8 Dec until further notice after failing to submit interim audited financial statements by the 30 Nov deadline.",
+        "headline": "Zetrix AI raises RM15.86 mil through employee share options amid mounting financial woes",
+        "summary": "Zetrix AI has defaulted on its RM2 bil sukuk, owes RM314 mil to the Road Transport Department and faces a RM353.1 mil IRB tax demand. It delayed dividend payments (RM105.2 mil unpaid as at Nov 23; now to pay by Dec 31, 2026) and cancelled its first interim dividend. 3Q net profit fell 34.4% to RM144.5 mil; cash fell to RM194.1 mil from RM533.1 mil.",
         "date": "2026-12-04",
-        "source_name": "The Star",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/04/metronic-shares-to-be-suspended",
-        "caution": null,
-        "negative_type": "regulatory"
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828505",
+        "caution": "Headline is about an ESOS fund raise; negative classification rests on the sukuk default and related problems summarised in the article.",
+        "negative_type": "default"
       },
       {
-        "company": "Astro Malaysia Holdings Bhd",
-        "stock_code": "ASTRO",
+        "company": "Hektar REIT",
+        "stock_code": "HEKTAR",
         "category": "negative",
-        "headline": "Astro falls into the red in third quarter",
-        "summary": "Net loss of RM6.30mil for quarter ended 31 Oct 2026 versus RM9.19mil profit a year earlier, on lower Ebitda.",
-        "date": "2026-12-03",
-        "source_name": "The Star",
-        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/03/astro-falls-into-the-red-in-the-third-quarter",
-        "caution": null,
-        "negative_type": "loss"
+        "headline": "Hektar REIT's manager reiterates denial of RM1.71 bil claims by school operator",
+        "summary": "KYSA Education Sdn Bhd, operator of Kolej Yayasan Saad (Melaka), filed a civil suit at the KL High Court naming Hektar REIT's trustee and manager among 10 defendants, seeking to void master lease agreements (2023, 2025) and a 2024 novation agreement, and claiming RM1.71 bil in alleged losses (exceeds REIT total assets of RM1.53 bil). The manager says the claims are without merit and will vigorously defend; financial impact cannot be quantified.",
+        "date": "2026-12-04",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828541",
+        "caution": "Contested claims only; not a judgement or admission of liability.",
+        "negative_type": "legal"
       }
     ],
     "recommended": [
-      {
-        "company": "JTGROUP",
-        "stock_code": "JTGROUP",
-        "category": "recommended",
-        "recommender": "GA",
-        "call_tag": "TV",
-        "entry_price": "0.870-0.880",
-        "cut_loss": 0.83,
-        "target_prices": [
-          0.95,
-          0.98
-        ],
-        "date": "2026-12-03",
-        "time": "15:32",
-        "source_name": "R369 (Remisier Zahid) Technical View Channel",
-        "note": "Group admin technical view."
-      },
       {
         "company": "Life Water Berhad",
         "stock_code": "LWSABAH",
@@ -133,7 +77,7 @@
         "date": "2026-12-04",
         "time": "09:17",
         "source_name": "R369 (Remisier Zahid) Technical View Channel",
-        "note": "M+Global technical buy call. No entry price given."
+        "note": "Technical buy call by M+Global Research Team; no entry price, cut-loss or target given in the post."
       }
     ]
   }
