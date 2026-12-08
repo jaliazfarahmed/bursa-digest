@@ -1,0 +1,162 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-08",
+  "updated_at": "2026-12-08T09:04:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Kelington Group Bhd",
+        "stock_code": "KGB",
+        "category": "contract",
+        "headline": "Kelington bags RM275.4 mil China memory chip plant contract, its largest-ever in China",
+        "summary": "Subsidiary Kelington Engineering (Shanghai) Co Ltd accepted a letter of award for a 438 million yuan (RM275.4 mil) contract for advanced engineering works on the bulk gas supply system at a memory chip plant in China, from one of China's largest memory chip manufacturers. Works start immediately and are targeted for completion by November 2028. China order book rose to RM845 mil from RM410 mil; YTD contract wins reached a record RM5.11 bil.",
+        "date": "2026-12-07",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828775",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 275400000,
+        "counterparty": "One of China's largest memory chip manufacturers (unnamed)"
+      },
+      {
+        "company": "ES Sunlogy Bhd",
+        "stock_code": "SUNLOGY",
+        "category": "contract",
+        "headline": "ES Sunlogy unit clinches RM57.47 mil TNB contract for 275kV switching station supplying Intel Penang",
+        "summary": "Wholly owned Savelite Engineering Sdn Bhd received a letter of acceptance from Tenaga Nasional Bhd on Dec 4 for a 275kV transmission main intake gas-insulated switching station to supply bulk electricity to Intel's Penang operations. Works commenced Dec 4 and are to be completed within 540 days (about 18 months). Contract value includes 6% SST. Bursa filing was on Monday, Dec 7.",
+        "date": "2026-12-07",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828720",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 57470000,
+        "counterparty": "Tenaga Nasional Bhd (TNB)"
+      },
+      {
+        "company": "Powerwell Holdings Bhd",
+        "stock_code": "PWRWELL",
+        "category": "contract",
+        "headline": "Powerwell unit bags RM47.75 mil switchboard orders for Port Dickson hyperscale data centre",
+        "summary": "Wholly owned Kejuruteraan Powerwell Sdn Bhd received two purchase orders worth a combined RM47.75 mil from an undisclosed customer to supply switchboards for a hyperscale data centre in Port Dickson, Negeri Sembilan. Orders are expected to be fulfilled by end-2027 and to contribute positively to earnings for FY2027 and FY2028. Order book was about RM376.7 mil as at end-September, excluding these orders.",
+        "date": "2026-12-07",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828769",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 47750000,
+        "counterparty": "Undisclosed customer"
+      },
+      {
+        "company": "AWC Bhd",
+        "stock_code": "AWC",
+        "category": "contract",
+        "headline": "AWC wins S$1.8 mil (about RM5.8 mil) Singapore hospital supply contract",
+        "summary": "Subsidiary M & C Engineering and Trading (S) Pte Ltd accepted a purchase order from Dai-Dan International Asia Pte Ltd on Dec 7 to supply and deliver HVAC control and balancing valves, dirt separators and a pressure maintenance system for five chillers for the redevelopment of Alexandra Hospital, Singapore. Standard delivery lead time is 14 to 18 weeks after receipt of order.",
+        "date": "2026-12-07",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/08/awc-bags-rm58mil-hospital-deal",
+        "caution": "RM value is NST's approximation of S$1.8 mil.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 5800000,
+        "counterparty": "Dai-Dan International Asia Pte Ltd"
+      },
+      {
+        "company": "MGB Bhd",
+        "stock_code": "MGB",
+        "category": "contract",
+        "headline": "MGB unit inks JV with Prisma Craft for residential project on 13.39 acres in Rawang",
+        "summary": "Indirect wholly owned MGB Development Sdn Bhd entered into a joint venture with Prisma Craft Sdn Bhd for a proposed residential development on five parcels of Malay reserve leasehold land totalling 13.39 acres in Gombak/Rawang, Selangor. GDV not disclosed. Prisma Craft is entitled to 0.8% of the project's net sales value; both parties have 12 months to fulfil conditions precedent. Construction expected to start within 12 months thereafter and be completed within five years.",
+        "date": "2026-12-07",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828772",
+        "caution": "Subject to conditions precedent (land acquisition, conversion, approvals) within 12 months; GDV not disclosed.",
+        "deal_type": "jv",
+        "binding": true,
+        "value_rm": null,
+        "counterparty": "Prisma Craft Sdn Bhd"
+      },
+      {
+        "company": "Jaycorp Bhd",
+        "stock_code": "JAYCORP",
+        "category": "contract",
+        "headline": "Jaycorp signs memorandum of agreement with China Tianying to study 500-tonne-a-day waste-to-energy plant in Sabah",
+        "summary": "Jaycorp signed a memorandum of agreement with Shenzhen-listed China Tianying Inc to look into jointly developing a 500-tonne-a-day municipal waste-to-energy plant in Kimanis, Sabah. The parties intend to form an SPV (Jaycorp 60%, China Tianying 40%) once the Sabah government accepts a letter of intent. Agreement valid for two years, extendable.",
+        "date": "2026-12-07",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828800",
+        "caution": "Exploratory feasibility study only; not yet binding.",
+        "deal_type": "mou",
+        "binding": false,
+        "value_rm": null,
+        "counterparty": "China Tianying Inc"
+      },
+      {
+        "company": "XOX Bhd",
+        "stock_code": "XOX",
+        "category": "contract",
+        "headline": "XOX and KTMB ink three-year MoU on mobile connectivity for railway network",
+        "summary": "XOX signed a memorandum of understanding with Keretapi Tanah Melayu Bhd (KTMB) to explore ways to improve mobile connectivity across KTMB's railway network, covering potential new mobile products, digital service integration and joint marketing. No investment amount or commercial terms disclosed; valid for three years. Not expected to materially affect XOX's FY2027 earnings.",
+        "date": "2026-12-07",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828801",
+        "caution": "MoU only; not yet binding.",
+        "deal_type": "mou",
+        "binding": false,
+        "value_rm": null,
+        "counterparty": "Keretapi Tanah Melayu Bhd (KTMB)"
+      }
+    ],
+    "positive": [],
+    "negative": [
+      {
+        "company": "Zetrix AI Bhd",
+        "stock_code": "ZETRIX",
+        "category": "negative",
+        "headline": "Bursa Malaysia takes Zetrix AI to court over unpaid FY2025 dividends",
+        "summary": "Bursa Malaysia Securities filed an originating summons on Monday at the KL High Court against Zetrix AI and its share registrar GAP Advisory, seeking to compel payment of outstanding cash dividends. The FY2025 final dividend of 2.89 sen per share was originally due Sept 18; unpaid dividends totalled RM105.2 mil across 50 CDS accounts as at Nov 23. Bursa rejected Zetrix's extension request on Nov 20 and dismissed its appeal on Dec 4. Zetrix gave no updated payment timeline.",
+        "date": "2026-12-07",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828753",
+        "caution": null,
+        "negative_type": "legal"
+      },
+      {
+        "company": "TWL Holdings Bhd",
+        "stock_code": "TWL",
+        "category": "negative",
+        "headline": "Bursa reprimands TWL Holdings and five directors, fines total RM650,000 over ESOS breaches",
+        "summary": "Bursa Malaysia publicly reprimanded TWL and five directors for ESOS share issuances without prior shareholder approval: 110 million shares allotted to executive chairman Datuk Tan Wei Lian on July 10, 2025 (approval only Dec 10, 2025) and 119.7 million shares to his wife with no approval sought, plus late or missing announcements of ESOS offers. Four directors were fined RM600,000 combined; Tan was separately fined RM50,000 for late disclosure of 46 share dealings. Bursa called it a serious governance failure.",
+        "date": "2026-12-07",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828783",
+        "caution": null,
+        "negative_type": "regulatory"
+      }
+    ],
+    "recommended": [
+      {
+        "company": "Top Glove Corporation Bhd",
+        "stock_code": "TOPGLOV",
+        "category": "recommended",
+        "recommender": "GA",
+        "call_tag": "TV",
+        "entry_price": "0.900-0.910",
+        "cut_loss": 0.85,
+        "target_prices": [
+          0.96,
+          1
+        ],
+        "date": "2026-12-07",
+        "time": "09:20",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "Group admin technical view. Quarterly results not yet released; expected next week. No cut-loss trigger reported."
+      }
+    ]
+  }
+}
