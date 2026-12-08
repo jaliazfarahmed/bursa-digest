@@ -1,7 +1,7 @@
 {
   "version": "1.0",
   "digest_date": "2026-12-08",
-  "updated_at": "2026-12-08T09:04:00+08:00",
+  "updated_at": "2026-12-08T10:22:00+08:00",
   "timezone": "Asia/Kuala_Lumpur",
   "source": "BMB News Bot",
   "sections": {
@@ -140,6 +140,22 @@
       }
     ],
     "recommended": [
+      {
+        "company": "Powerwell Holdings Berhad",
+        "stock_code": "PWRWELL",
+        "category": "recommended",
+        "recommender": "M+",
+        "call_tag": "MB",
+        "entry_price": null,
+        "cut_loss": null,
+        "target_prices": [
+          1.25
+        ],
+        "date": "2026-12-08",
+        "time": "09:08",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "M+ Maintain BUY, TP RM1.25 unchanged (17.0x P/E on mid-FY28f EPS). After RM47.8m switchboard POs for a Port Dickson hyperscale data centre."
+      },
       {
         "company": "Top Glove Corporation Bhd",
         "stock_code": "TOPGLOV",
