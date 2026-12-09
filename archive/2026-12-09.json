@@ -1,0 +1,189 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-09",
+  "updated_at": "2026-12-09T10:06:42+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Vantris Energy Bhd",
+        "stock_code": "VANTNRG",
+        "category": "contract",
+        "headline": "Vantris Energy JV bags second Petrobras job in a month, worth US$427 mil (RM1.78 bil)",
+        "summary": "Vantris Energy's indirect 50%-owned joint venture with Paratus Energy Services bagged an offshore pipe-laying support vessel services contract from Petrobras worth US$427 million (RM1.78 billion). The contract, awarded to Seagems Offshore Ltd, was signed in Rio de Janeiro on Monday. Work is expected to commence in January 2028 for four years and to contribute positively from FY2029. It follows a US$410 million (RM1.7 billion) Petrobras contract won on Nov 16.",
+        "date": "2026-12-08",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828908",
+        "caution": "Awarded to a subsidiary of Vantris Energy's indirect 50%-owned JV, not to Vantris Energy directly.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 1780000000,
+        "counterparty": "Petroleo Brasileiro SA (Petrobras)"
+      },
+      {
+        "company": "AWC Bhd",
+        "stock_code": "AWC",
+        "category": "contract",
+        "headline": "AWC's JV bags 10-year RM260.8 mil concession to manage federal government buildings in Sarawak",
+        "summary": "Special-purpose vehicle Gerbang Borneo Sepadu Sdn Bhd, in which AWC's wholly owned Ambang Wira Sdn Bhd holds 30%, entered into a public-private partnership agreement with the Malaysian government, represented by the Works Ministry, for a 10-year concession worth an estimated RM260.8 million. The concession was signed on Monday. Fees are expected to be about RM26.1 million per annum. The project runs from Jan 1, 2027 to Dec 31, 2036. Ambang Wira also entered into a joint venture agreement with Mexajati Sdn Bhd and Pembinaan Kuantiti Sdn Bhd.",
+        "date": "2026-12-08",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828918",
+        "caution": "AWC's subsidiary holds a 30% equity interest in the concession SPV; the RM260.8 mil is the estimated concession value, not AWC's share.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 260800000,
+        "counterparty": "Malaysian government (Works Ministry)"
+      },
+      {
+        "company": "Ni Hsin Group Bhd",
+        "stock_code": "NIHSIN",
+        "category": "contract",
+        "headline": "Ni Hsin signs master agreement for electric motorcycle supply worth an estimated RM200 mil over five years",
+        "summary": "Ni Hsin signed a master agreement with Turkish vehicle distributor Spormoto for its international electric motorcycle venture. Both parties committed to a baseline supply and purchase volume of 10,000 electric motorcycles worth an estimated RM200 million over the five-year initial term, effective Jan 1, 2027 until Dec 31, 2031. The agreement supersedes a letter of intent signed in November and covers supply, marketing, distribution and after-sales support across Türkiye and several nearby markets.",
+        "date": "2026-12-08",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828841",
+        "caution": "RM200 mil is an estimated baseline supply value over five years, not a fixed awarded sum.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 200000000,
+        "counterparty": "Spormoto Otomotiv Ve Servis Hizmetleri Ticaret AS"
+      },
+      {
+        "company": "Econpile Holdings Bhd",
+        "stock_code": "ECONBHD",
+        "category": "contract",
+        "headline": "Econpile bags RM45 mil earthworks and substructure contract from KL City Gateway",
+        "summary": "Wholly owned Econpile (M) Sdn Bhd received a letter of award from KL City Gateway Sdn Bhd for a RM45 million contract to undertake earthworks and substructure works for a proposed 44-storey apartment block in Kampung Baru, Kuala Lumpur. This is Econpile's second contract from KL City Gateway in less than a month. The project is expected to be completed within 16 months from commencement, which will be no later than May 31, 2027.",
+        "date": "2026-12-08",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828969",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 45000000,
+        "counterparty": "KL City Gateway Sdn Bhd"
+      },
+      {
+        "company": "Haily Group Bhd",
+        "stock_code": "HAILY",
+        "category": "contract",
+        "headline": "Haily bags RM28.8 mil contract from Genting Property to build 120 houses in Kulai",
+        "summary": "Wholly owned Haily Construction Sdn Bhd accepted a letter of award from Genting Property Sdn Bhd, the property division of Genting Plantations, for a RM28.8 million contract to build 120 double-storey terraced houses in Kulai, Johor, including a double-chamber TNB substation. Construction is scheduled to commence on June 1, 2027 and be completed by Aug 31, 2028.",
+        "date": "2026-12-08",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828936",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 28800000,
+        "counterparty": "Genting Property Sdn Bhd"
+      },
+      {
+        "company": "GUH Holdings Bhd",
+        "stock_code": "GUH",
+        "category": "contract",
+        "headline": "GUH unit inks JV for colocation data centre infrastructure leasing",
+        "summary": "Wholly owned GUH Asset Holdings Sdn Bhd signed a shareholders' agreement with Forenode Infrastructure Sdn Bhd and Polaris Digital Sdn Bhd to incorporate a special purpose vehicle for colocation data centre infrastructure leasing in Malaysia. GUH Asset will hold 30%, Forenode 60% and Polaris 10%. A Dec 9 follow-up said GUHAH's total capital commitment is US$3 million, financed by internally generated funds. The Star headline described the investment as RM12.5 mil.",
+        "date": "2026-12-08",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/08/guh-unit-inks-jv-for-colocation-data-centre-infrastructure-leasing",
+        "caution": "Capital commitment stated as US$3 mil in the article body; The Star's Dec 9 headline says RM12.5 mil. Ringgit value not used.",
+        "deal_type": "jv",
+        "binding": true,
+        "value_rm": null,
+        "counterparty": "Forenode Infrastructure Sdn Bhd and Polaris Digital Sdn Bhd"
+      },
+      {
+        "company": "Aemulus Holdings Bhd",
+        "stock_code": "AEMULUS",
+        "category": "contract",
+        "headline": "Aemulus signs letter of intent to acquire 7.74% stake in China semiconductor test equipment maker for up to RM7.49 mil",
+        "summary": "Aemulus proposed to invest up to 12 million yuan (RM7.49 million) to subscribe for a 7.74% stake in Voker Precision Technology (Shaoxing) Co Ltd, a China-based semiconductor test equipment firm focused on advanced packaging and co-packaged optics-related test systems. Its wholly owned subsidiary signed a letter of intent with Voker on Tuesday. The investment is subject to due diligence and definitive agreements.",
+        "date": "2026-12-08",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828962",
+        "caution": "Letter of intent only; not yet binding.",
+        "deal_type": "acquisition",
+        "binding": false,
+        "value_rm": 7490000,
+        "counterparty": "Voker Precision Technology (Shaoxing) Co Ltd"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Vantris Energy Bhd",
+        "stock_code": "VANTNRG",
+        "category": "positive",
+        "headline": "Vantris Energy posts RM42.38 mil 3Q net profit as core operations turn around",
+        "summary": "Vantris Energy reported a third-quarter net profit of RM42.38 million for the quarter ended Oct 31, 2026, its fourth consecutive profitable quarter since completing financial restructuring in September 2025. Operating profit swung to RM116.63 million from an operating loss of RM97.07 million a year earlier. The engineering and construction segment returned to pre-tax profit of RM25.83 million from a loss of RM125.51 million. Group CEO Muhammad Zamri Jusoh said the quarter shows the turnaround taking hold. No dividend was announced. Order book stood at RM8.8 billion.",
+        "date": "2026-12-08",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828949",
+        "caution": "Net profit fell 99% year-on-year from RM4.27 bil because that quarter included a one-off RM4.47 bil debt-forgiveness gain, and fell 43.7% quarter-on-quarter."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Magni-Tech Industries Bhd",
+        "stock_code": "MAGNI",
+        "category": "negative",
+        "headline": "Magni-Tech 2Q net profit falls 38.9% to RM19.7 mil, a five-year low",
+        "summary": "Magni-Tech reported its lowest quarterly earnings in five years as garment orders fell. Net profit for the second quarter ended Oct 31, 2026 fell 38.91% to RM19.7 million from RM32.25 million a year earlier. Quarterly revenue declined 20.41% to RM276.2 million. For the first six months, net profit decreased 27.66% to RM49.08 million. It declared a second interim dividend of 2.3 sen, down from 3 sen a year earlier.",
+        "date": "2026-12-08",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828953",
+        "caution": null,
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "Zetrix AI Bhd",
+        "stock_code": "ZETRIX",
+        "category": "negative",
+        "headline": "Zetrix AI receives court summons over unpaid dividends; case management set for Dec 10",
+        "summary": "Zetrix AI said it has received court papers over Bursa Malaysia Securities' legal action on its unpaid dividends, with case management scheduled for Thursday, Dec 10. Bursa is seeking a declaration that the company, its directors and officers breached the Main Market Listing Requirements, and an order requiring payment of outstanding dividend entitlements within two working days of the order. Unpaid dividends totalled RM105.2 million across 50 shareholder accounts as at Nov 23. Earlier on Tuesday the company had said it had not yet been served.",
+        "date": "2026-12-08",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/828971",
+        "caution": null,
+        "negative_type": "legal"
+      }
+    ],
+    "recommended": [
+      {
+        "company": "AWC Berhad",
+        "stock_code": "AWC",
+        "category": "recommended",
+        "recommender": "M+",
+        "call_tag": "MB",
+        "entry_price": null,
+        "cut_loss": null,
+        "target_prices": [
+          0.8
+        ],
+        "date": "2026-12-09",
+        "time": "09:09",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "M+ Maintain BUY, TP RM0.80 unchanged (12.0x P/E on mid-FY28f fully diluted EPS of 6.69 sen, implying 12.7% upside). Company update on AWC's Sarawak JV and PPP concession."
+      },
+      {
+        "company": "Powerwell Holdings Berhad",
+        "stock_code": "PWRWELL",
+        "category": "recommended",
+        "recommender": "M+",
+        "call_tag": "MB",
+        "entry_price": null,
+        "cut_loss": null,
+        "target_prices": [
+          1.25
+        ],
+        "date": "2026-12-08",
+        "time": "09:08",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "M+ Maintain BUY with an unchanged TP of RM1.25, based on 17.0x P/E on mid-FY28f EPS of 7.38 sen."
+      }
+    ]
+  }
+}
