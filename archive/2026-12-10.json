@@ -1,0 +1,205 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-10",
+  "updated_at": "2026-12-10T10:20:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Vantris Energy Bhd",
+        "stock_code": "VANTNRG",
+        "category": "contract",
+        "headline": "Vantris Energy JV wins RM1.78bil Petrobras pipe-laying vessel contract",
+        "summary": "Seagems Offshore, subsidiary of Vantris Energy's 50%-owned indirect JV with Paratus Energy Services, was awarded a four-year US$427mil (RM1.78bil) contract by Petrobras after a competitive tender, signed Dec 7. Work starts Jan 2028 using the Seagems Jade; earnings contribution from FY ending Jan 31, 2029.",
+        "date": "2026-12-09",
+        "source_name": "The Star Business",
+        "source_url": "http://www.thestar.com.my/business/business-news/2026/12/09/vantris-energy-secures-rm178bil-brazil-contract",
+        "caution": "Awarded to a 50%-owned JV; work only begins Jan 2028.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 1780000000,
+        "counterparty": "Petroleo Brasileiro SA (Petrobras)"
+      },
+      {
+        "company": "AWC Bhd",
+        "stock_code": "AWC",
+        "category": "contract",
+        "headline": "AWC unit in JV for RM260.8mil, 10-year Sarawak govt buildings concession",
+        "summary": "Ambang Wira Sdn Bhd signed a JV agreement on Dec 7 with Mexajati and Pembinaan Kuantiti; concession company Gerbang Borneo Sepadu signed the PPP agreement with the government for Jan 2027-Dec 2036. AWSB keeps 30% of the concession company; fees about RM260.8mil.",
+        "date": "2026-12-09",
+        "source_name": "The Star Business",
+        "source_url": "http://www.thestar.com.my/business/business-news/2026/12/09/awc-bags-rm2608mil-sarawak-job",
+        "caution": "Subject to conditions precedent; AWSB holds only 30% after disposing 70% equity for RM1.89mil.",
+        "deal_type": "jv",
+        "binding": true,
+        "value_rm": 260800000,
+        "counterparty": "Works Ministry / Government of Malaysia (concession); JV partners Mexajati Sdn Bhd and Pembinaan Kuantiti Sdn Bhd"
+      },
+      {
+        "company": "Ni Hsin Group Bhd",
+        "stock_code": "NIHSIN",
+        "category": "contract",
+        "headline": "Ni Hsin EV unit signs RM200mil, 5-year e-motorcycle supply deal with Turkiye distributor",
+        "summary": "Ni Hsin EV Tech signed a master supply and distribution agreement with Spormoto Otomotiv on Dec 7, effective Jan 1, 2027. Baseline supply of 10,000 smart electric motorcycles (about RM200mil), plus 4,000 battery packs and 400 swapping cabinets. Spormoto becomes exclusive distributor in Turkiye and several other markets.",
+        "date": "2026-12-09",
+        "source_name": "The Star Business",
+        "source_url": "http://www.thestar.com.my/business/business-news/2026/12/09/ni-hsin-unit-inks-rm200mil-turkiye-deal",
+        "caution": "RM200mil is an estimated baseline commitment; exclusivity is subject to an initial first-quarter order of at least 100 units.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 200000000,
+        "counterparty": "Spormoto Otomotiv Ve Servis Hizmetleri Ticaret AS"
+      },
+      {
+        "company": "Haily Group Bhd",
+        "stock_code": "HAILY",
+        "category": "contract",
+        "headline": "Haily Construction wins RM28.8mil Kulai housing job from Genting Property",
+        "summary": "Haily Construction accepted the letter of award on Dec 8, 2026 for Package 1, Phase 4B-1 in Kulai, Johor: 120 double-storey terrace houses plus a TNB substation.",
+        "date": "2026-12-09",
+        "source_name": "The Star Business",
+        "source_url": "http://www.thestar.com.my/business/business-news/2026/12/09/haily-group-unit-bags-rm288mil-kulai-housing-job",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 28800000,
+        "counterparty": "Genting Property Sdn Bhd"
+      },
+      {
+        "company": "GUH Holdings Bhd",
+        "stock_code": "GUH",
+        "category": "contract",
+        "headline": "GUH enters JV to build Petaling Jaya colocation data centre (US$3mil commitment)",
+        "summary": "GUH Asset Holdings signed a shareholders' agreement with Forenode Infrastructure (60%) and Polaris Digital (10%) for an SPV to develop and operate a colocation data centre in Petaling Jaya; GUHAH holds 30% and commits US$3mil (headline RM12.5mil), funded from internal funds. First move into digital infrastructure.",
+        "date": "2026-12-09",
+        "source_name": "The Star Business",
+        "source_url": "http://www.thestar.com.my/business/business-news/2026/12/09/guh-to-invest-rm125mil-in-pj-data-centre-venture",
+        "caution": "Value is GUH's own investment (US$3mil, RM12.5mil per The Star headline), not a revenue contract.",
+        "deal_type": "jv",
+        "binding": true,
+        "value_rm": 12500000,
+        "counterparty": "Forenode Infrastructure Sdn Bhd and Polaris Digital Sdn Bhd"
+      },
+      {
+        "company": "Manforce Group Bhd",
+        "stock_code": "MFGROUP",
+        "category": "contract",
+        "headline": "Manforce signs MoU with Setlary on early wage access for up to 6,000 workers",
+        "summary": "Manforce Group signed an MoU with Set Gaji Sdn Bhd (Setlary) for earned wage access and a worker welfare marketplace, targeted for rollout in Jan 2027. No financial value disclosed.",
+        "date": "2026-12-09",
+        "source_name": "The Star Business",
+        "source_url": "http://www.thestar.com.my/business/business-news/2026/12/09/manforce-inks-mou-with-setlary-to-improve-welfare-of-up-to-6000-workers",
+        "caution": "Non-binding MoU (non-binding for one year); no value disclosed and no direct cost/revenue to Manforce stated.",
+        "deal_type": "mou",
+        "binding": false,
+        "value_rm": null,
+        "counterparty": "Set Gaji Sdn Bhd (Setlary)"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Eco World Development Group Bhd",
+        "stock_code": "ECOWLD",
+        "category": "positive",
+        "headline": "EcoWorld posts record FY26 profit RM534.5mil, sales RM5.55bil; 2 sen final dividend",
+        "summary": "FY ended Oct 31, 2026 net profit rose 22% to RM534.52mil, revenue up 47% to RM4.3bil; record sales RM5.55bil beat RM4bil target. Final dividend 2 sen, full-year payout a record 8 sen.",
+        "date": "2026-12-09",
+        "source_name": "The Edge Malaysia",
+        "source_url": "http://www.theedgemarkets.com/node/829052",
+        "caution": "Profit boosted by completion of several large industrial land sales."
+      },
+      {
+        "company": "Bermaz Auto Bhd",
+        "stock_code": "BAUTO",
+        "category": "positive",
+        "headline": "Bermaz Auto 2Q net profit more than doubles to RM38.6mil; 2 sen dividend",
+        "summary": "Net profit for 2QFY2027 (Oct 31) rose to RM38.59mil from RM17.2mil on stronger Mazda sales in Malaysia and a turnaround at associates; second interim dividend 2 sen (first-half 4 sen vs 2 sen). 6M profit more than tripled to RM79.1mil.",
+        "date": "2026-12-09",
+        "source_name": "The Edge Malaysia",
+        "source_url": "http://www.theedgemarkets.com/node/829099",
+        "caution": "Quarter-on-quarter net profit fell 4.7%; the source's revenue figures are internally inconsistent (says +5.1% but RM548.91mil vs RM556.47mil), so revenue not cited."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Zelan Bhd",
+        "stock_code": "ZELAN",
+        "category": "negative",
+        "headline": "Bursa rejects Zelan regularisation plan; trading suspended Dec 17, delisting Jan 13",
+        "summary": "Bursa Securities rejected Zelan's PN17 regularisation plan (PN17 since April 2023), citing financial viability concerns. Trading suspended from Dec 17, 2026 and delisting Jan 13, 2027 unless an appeal is filed by Jan 8, 2027.",
+        "date": "2026-12-09",
+        "source_name": "The Star Business",
+        "source_url": "http://www.thestar.com.my/business/business-news/2026/12/09/zelan-faces-delisting-after-bursa-rejects-regularisation-plan",
+        "caution": "Delisting is deferred if a timely appeal is filed, but suspension proceeds regardless. Shares fell 90% on Dec 10 per KLSE Screener headline.",
+        "negative_type": "pn17"
+      },
+      {
+        "company": "Magni-Tech Industries Bhd",
+        "stock_code": "MAGNI",
+        "category": "negative",
+        "headline": "Magni-Tech 2Q net profit falls 38.9% to RM19.7mil",
+        "summary": "2Q ended Oct 31, 2026 net profit down 38.9% to RM19.7mil, revenue down 20.4% to RM276.2mil; garment pre-tax profit down 37.7%. 6M net profit down 27.7% to RM49.1mil.",
+        "date": "2026-12-09",
+        "source_name": "The Star Business",
+        "source_url": "http://www.thestar.com.my/business/business-news/2026/12/09/magni-techs-2q-net-profit-declines-389",
+        "caution": "Still declared a 2.3 sen second interim dividend; packaging segment profit rose 48.4%.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "LB Aluminium Bhd",
+        "stock_code": "LBALUM",
+        "category": "negative",
+        "headline": "LB Aluminium 2Q net profit falls 40.5% to RM13.1mil",
+        "summary": "2QFY2027 net profit fell to RM13.1mil from RM22.03mil on narrower aluminium margins and lower property contribution; revenue down 5.8% to RM255.14mil. No dividend.",
+        "date": "2026-12-09",
+        "source_name": "The Edge Malaysia",
+        "source_url": "http://www.theedgemarkets.com/node/829107",
+        "caution": null,
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "VS Industry Bhd",
+        "stock_code": "VS",
+        "category": "negative",
+        "headline": "VS Industry 1Q net profit halves, down 52.8% to RM14.46mil",
+        "summary": "1QFY2027 (Oct 31) net profit fell to RM14.46mil from RM30.63mil as customers' cost optimisation squeezed margins; revenue up 5.8% to RM1.14bil; Philippines pre-tax loss RM11.7mil. Shares fell ~12% on Dec 10 as results were below estimates.",
+        "date": "2026-12-09",
+        "source_name": "The Star Business",
+        "source_url": "http://www.thestar.com.my/business/business-news/2026/12/09/vs-industry-1q-net-profit-falls-528-to-rm1446mil",
+        "caution": "Quarter-on-quarter the group returned to profit from a RM21.96mil loss in 4QFY2026.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "TSH Resources Bhd",
+        "stock_code": "TSH",
+        "category": "negative",
+        "headline": "TSH Resources units under Singapore NEA transboundary haze investigation",
+        "summary": "Two TSH subsidiaries received NEA notices on Dec 9 to submit further documents by Dec 18; NEA is investigating possible offences under Sections 5/10(6)/14 of the Transboundary Haze Pollution Act.",
+        "date": "2026-12-09",
+        "source_name": "The Edge Malaysia",
+        "source_url": "http://www.theedgemarkets.com/node/829101",
+        "caution": "Investigation only; no finding of offence or penalty reported.",
+        "negative_type": "regulatory"
+      }
+    ],
+    "recommended": [
+      {
+        "company": "AWC Berhad",
+        "stock_code": "AWC",
+        "category": "recommended",
+        "recommender": "M+",
+        "call_tag": "MB",
+        "entry_price": null,
+        "cut_loss": null,
+        "target_prices": [
+          0.8
+        ],
+        "date": "2026-12-09",
+        "time": "08:43",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "M+ Global Research Team company update: Maintain BUY, TP RM0.80 (12.7% upside)."
+      }
+    ]
+  }
+}
