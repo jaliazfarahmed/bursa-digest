@@ -1,0 +1,175 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-11",
+  "updated_at": "2026-12-11T10:15:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "MN Holdings Bhd",
+        "stock_code": "MNHLDG",
+        "category": "contract",
+        "headline": "MN Holdings wins RM137.8mil TNB substation contract",
+        "summary": "Subsidiaries MN Power Transmission and Mutu Nusantara were awarded a RM137.8mil contract by Tenaga Nasional to build a 275kV GIS switching substation in Kenyir, Terengganu, the group's largest direct contract to date. Expected completion March 2027; order book now RM977.8mil.",
+        "date": "2026-12-10",
+        "source_name": "One Tiger Arena",
+        "source_url": "https://onetiger.com/bm/mn-holdings-raih-kontrak-rm137-8-juta-perkukuh-peranan-dalam-sektor-tenaga/",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 137800000,
+        "counterparty": "Tenaga Nasional Bhd"
+      },
+      {
+        "company": "Insights Analytics Bhd",
+        "stock_code": "IAB",
+        "category": "contract",
+        "headline": "Insights Analytics secures first tender from Lembaga Air Perak",
+        "summary": "Insights Analytics won its first tender from Lembaga Air Perak to assess the structural condition of a 12km water pipeline in Hilir Perak using its p-CAT technology. Field testing Jan 25-30, 2027, results due April 2027. Contract value not disclosed in the article.",
+        "date": "2026-12-10",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/10/insights-analytics-secures-first-tender-from-lembaga-air-perak",
+        "caution": "Contract value not disclosed.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": null,
+        "counterparty": "Lembaga Air Perak"
+      },
+      {
+        "company": "Revenue IF Bhd",
+        "stock_code": "REVENUE",
+        "category": "contract",
+        "headline": "Revenue IF explores 51% acquisition of MyNasional EKYC from Datasonic",
+        "summary": "Revenue IF sent a letter of expression of interest on Dec 9 to buy 51% (717,570 shares) of MyNasional EKYC Holdings from Datasonic Group; Datasonic agreed in principle on Dec 10 to explore the deal.",
+        "date": "2026-12-10",
+        "source_name": "I3investor (Bursa announcement)",
+        "source_url": "https://klse.i3investor.com/web/announcement/detail/2125936",
+        "caution": "Not binding: exploratory only, subject to due diligence and definitive agreements.",
+        "deal_type": "acquisition",
+        "binding": false,
+        "value_rm": null,
+        "counterparty": "Datasonic Group Bhd"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Negri Sembilan Oil Palms Bhd",
+        "stock_code": "NSOP",
+        "category": "positive",
+        "headline": "NSOP declares 19 sen special dividend",
+        "summary": "Special single-tier dividend of 19 sen per share for FY ending Dec 31, 2026. Ex-date Dec 11, entitlement date Dec 14, payment Dec 31.",
+        "date": "2026-12-11",
+        "source_name": "KLSE Screener (Bursa entitlement)",
+        "source_url": "https://www.klsescreener.com/v2/stocks/announcement/2038/2489357",
+        "caution": null
+      },
+      {
+        "company": "Kumpulan Perangsang Selangor Bhd",
+        "stock_code": "KPS",
+        "category": "positive",
+        "headline": "KPS special dividend of 2.5 sen",
+        "summary": "Special dividend of 2.50 sen per share for FY ending Dec 31, 2026. Ex-date Dec 10, entitlement date Dec 11, payment Dec 24.",
+        "date": "2026-12-10",
+        "source_name": "KLSE Screener (Bursa entitlement)",
+        "source_url": "https://www.klsescreener.com/v2/stocks/announcement/5843/2489345",
+        "caution": null
+      }
+    ],
+    "negative": [
+      {
+        "company": "Zelan Bhd",
+        "stock_code": "ZELAN",
+        "category": "negative",
+        "headline": "Bursa rejects Zelan's PN17 regularisation plan; shares plunge 90%",
+        "summary": "Bursa Securities rejected Zelan's regularisation plan, noting pro forma equity of only 37.8% of share capital and unresolved going-concern concerns. Trading will be suspended from Dec 17; Zelan has until Jan 8 to appeal the impending delisting.",
+        "date": "2026-12-10",
+        "source_name": "Free Malaysia Today",
+        "source_url": "https://www.freemalaysiatoday.com/category/highlight/2026/12/10/zelan-plunges-90-after-bursa-rejects-regularisation-plan",
+        "caution": "Delisting on hold only if an appeal is filed; suspension stays regardless.",
+        "negative_type": "pn17"
+      },
+      {
+        "company": "Poh Kong Holdings Bhd",
+        "stock_code": "POHKONG",
+        "category": "negative",
+        "headline": "Poh Kong 1Q profit falls 30% on softer demand",
+        "summary": "Net profit fell 30.2% to RM27.66mil in the quarter ended Oct 31, 2026 as revenue dropped 16.4% to RM367.88mil on weaker gold jewellery and investment demand; EPS 6.74 sen vs 9.65 sen.",
+        "date": "2026-12-11",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/11/poh-kong-1q-profit-falls-30-on-softer-demand",
+        "caution": null,
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "VS Industry Bhd",
+        "stock_code": "VS",
+        "category": "negative",
+        "headline": "VS Industry swings to core loss in 1Q27, two research houses downgrade",
+        "summary": "VS Industry reported a core loss of RM451,000 in 1Q27 versus a RM28mil core profit a year earlier, despite the seasonally stronger period; research houses downgraded the stock.",
+        "date": "2026-12-11",
+        "source_name": "The Star Business",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/11/mounting-margin-pressures-a-bane-for-vs-industry",
+        "caution": null,
+        "negative_type": "loss"
+      },
+      {
+        "company": "Jaycorp Bhd",
+        "stock_code": "JAYCORP",
+        "category": "negative",
+        "headline": "Jaycorp 1Q loss widens to RM0.49mil",
+        "summary": "Jaycorp posted a first-quarter (Oct 31, 2026) net loss of RM0.491mil versus RM0.087mil a year earlier; revenue fell about 4.7% to RM35.97mil.",
+        "date": "2026-12-10",
+        "source_name": "I3investor (Bursa announcement)",
+        "source_url": "https://klse.i3investor.com/web/announcement/detail/2125978",
+        "caution": "Small absolute loss.",
+        "negative_type": "loss"
+      },
+      {
+        "company": "Zetrix AI Bhd",
+        "stock_code": "ZETRIX",
+        "category": "negative",
+        "headline": "Bursa sues Zetrix AI over unpaid dividends; hearing Dec 22",
+        "summary": "The High Court set Dec 22 to hear Bursa Malaysia's suit against Zetrix AI and its share registrar over unpaid dividends; Zetrix previously disclosed RM105.2mil remained unpaid across 50 CDS accounts as at Nov 23.",
+        "date": "2026-12-10",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/829199",
+        "caution": null,
+        "negative_type": "legal"
+      }
+    ],
+    "recommended": [
+      {
+        "company": "KOPI",
+        "stock_code": "KOPI",
+        "category": "recommended",
+        "recommender": "GA",
+        "call_tag": "TV",
+        "entry_price": "1.050 - 1.080",
+        "cut_loss": 0.99,
+        "target_prices": [
+          1.15,
+          1.2
+        ],
+        "date": "2026-12-10",
+        "time": "16:21",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "Ex-dividend date Dec 11 (1.05 sen); price adjusts by the dividend."
+      },
+      {
+        "company": "Kelington Group Bhd",
+        "stock_code": "KGB",
+        "category": "recommended",
+        "recommender": "M+",
+        "call_tag": "TB",
+        "entry_price": null,
+        "cut_loss": null,
+        "target_prices": [],
+        "date": "2026-12-11",
+        "time": "08:49",
+        "source_name": "R369 (Remisier Zahid) Technical View Channel",
+        "note": "M+Global technical buy; levels are in the attached PDF, not captured."
+      }
+    ]
+  }
+}
