@@ -1,0 +1,117 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-15",
+  "updated_at": "2026-12-15T10:15:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Infomina Bhd",
+        "stock_code": "INFOM",
+        "category": "contract",
+        "headline": "Infomina bags RM240.45mil govt contract",
+        "summary": "Awarded RM240.45m contract by the Digital Ministry for MyGovCloud@PDSA cloud infrastructure expansion across three PDSA sites; 51-month duration.",
+        "date": "2026-12-15",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/15/infomina-bags-rm24045mil-govt-contract",
+        "caution": "Star page shows Tue 15 Dec 2026 dateline; search metadata listed 2026-12-14 (print edition date).",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 240450000,
+        "counterparty": "Digital Ministry (Malaysia)"
+      },
+      {
+        "company": "Kumpulan Kitacon Bhd",
+        "stock_code": "KITACON",
+        "category": "contract",
+        "headline": "Kitacon unit wins RM82mil Sepang project",
+        "summary": "Subsidiary received letter of award for main building works (64 factory units plus infrastructure) in Sepang; starts Dec 15, 16 months; to contribute from FY2027.",
+        "date": "2026-12-15",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/15/kitacon-unit-wins-rm82mil-sepang-project",
+        "caution": "Star page shows Tue 15 Dec 2026 dateline; search metadata listed 2026-12-14.",
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 82000000,
+        "counterparty": "Mitraland Wawasan Development Sdn Bhd"
+      },
+      {
+        "company": "Censof Holdings Bhd",
+        "stock_code": "CENSOF",
+        "category": "contract",
+        "headline": "Censof secures RM13.45m iPayment contract from Accountant General's Dept",
+        "summary": "Three-year iPayment contract worth RM13.45m; expected to contribute positively to earnings.",
+        "date": "2026-12-15",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/article/censof-secures-rm1345m-ipayment-contract-accountant-generals-dept",
+        "caution": "Article calls Dec 15 'Wednesday' (it is Tuesday); dateline Dec 15.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 13450000,
+        "counterparty": "Accountant General's Department"
+      },
+      {
+        "company": "Hibiscus Petroleum Bhd",
+        "stock_code": "HIBISCS",
+        "category": "contract",
+        "headline": "Brunei sovereign wealth fund to invest RM737 mil in Hibiscus Petroleum",
+        "summary": "BIA unit Mahkota Meridian to invest RM737.43m (shares + CRPS at RM3) for up to 25% stake; 50:50 JV with another BIA unit, up to RM1.47bn pool for Brunei upstream O&G. SSA signed Dec 14.",
+        "date": "2026-12-14",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/829651",
+        "caution": "Subject to shareholder, lender, Bursa and BNM approvals; completion targeted 1H2027.",
+        "deal_type": "jv",
+        "binding": true,
+        "value_rm": 1470000000,
+        "counterparty": "Brunei Investment Agency (Mahkota Meridian Sdn Bhd)"
+      },
+      {
+        "company": "Geohan Corp Bhd",
+        "stock_code": "GEOHAN",
+        "category": "contract",
+        "headline": "Geohan wins KL and JB jobs worth RM74.3m, order book grows to RM542 mil",
+        "summary": "Two contracts: RM60.3m from Perdana ParkCity (KL, 12 months from May 3, 2027) and RM14m from Kimlun Sdn Bhd (JB, 6 months from Dec 15, 2026).",
+        "date": "2026-12-14",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/829585",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 74280000,
+        "counterparty": "Perdana ParkCity Sdn Bhd; Kimlun Sdn Bhd"
+      },
+      {
+        "company": "Sarawak Consolidated Industries Bhd",
+        "stock_code": "SCIB",
+        "category": "contract",
+        "headline": "SCIB JV's Terengganu job extended",
+        "summary": "JV SCIB Sasoakai JV secured 5-month extension (Aug 1–Dec 31, 2026) of Terengganu state roads maintenance contract; adds RM11.5m, total about RM150m.",
+        "date": "2026-12-15",
+        "source_name": "The Star",
+        "source_url": "https://www.klsescreener.com/v2/news/view/1842714/SCIB_JV_s_Terengganu_job_extended",
+        "caution": "Fetched via KLSE Screener mirror of The Star (08:23am Dec 15); extension period is partly retroactive.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 11500000,
+        "counterparty": "Terengganu state government"
+      }
+    ],
+    "positive": [],
+    "negative": [
+      {
+        "company": "Aumas Resources Bhd",
+        "stock_code": "AUMAS",
+        "category": "negative",
+        "headline": "Aumas Resources to take legal action over RM24 mil in unpaid gold, silver bars",
+        "summary": "Subsidiary Wullersdorf Resources has not been paid RM24.36m for gold/silver doré bars delivered Nov 30 to Taipan Super; police report lodged Dec 11, lawyers appointed, two executive directors placed on administrative leave pending independent probe. Impairment to be recognised in FY Sept 2027.",
+        "date": "2026-12-14",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/829681",
+        "caution": "Financial loss amount uncertain; company says operations not materially affected.",
+        "negative_type": "legal"
+      }
+    ],
+    "recommended": []
+  }
+}
