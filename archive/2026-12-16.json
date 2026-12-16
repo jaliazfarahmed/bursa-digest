@@ -1,0 +1,106 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-16",
+  "updated_at": "2026-12-16T10:10:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Chin Hin Group Bhd",
+        "stock_code": "CHINHIN",
+        "category": "contract",
+        "headline": "Chin Hin bags RM247m contract to build Avisena hospital in Cyberjaya",
+        "summary": "Subsidiary Kayangan Kemas Sdn Bhd accepted a letter of award on 15 Dec 2026 to build an 11-storey, 156-bed private hospital in Bandar Cyberjaya. The contract sum is RM247.0m. Chin Hin did not disclose a timeline or scope of work.",
+        "date": "2026-12-15",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/829859",
+        "caution": "The company says no immediate material effect on FY2026 EPS, NA/share or gearing. It expects a positive earnings contribution over the contract period.",
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 247000000,
+        "counterparty": "Avisena East Sdn Bhd (unit of Avisena Holdings Sdn Bhd)"
+      },
+      {
+        "company": "Kumpulan Kitacon Bhd",
+        "stock_code": "KITACON",
+        "category": "contract",
+        "headline": "Kitacon unit wins RM82mil Sepang project",
+        "summary": "Subsidiary Kitacon Sdn Bhd accepted a letter of award on 14 Dec 2026 for main building, ancillary and infrastructure works. The work covers 64 factory units (32 semi-detached, 32 cluster) plus substations and a sewage treatment plant in Sepang, Selangor. It starts on 15 Dec and runs 16 months. The company expects a positive earnings contribution from FY2027.",
+        "date": "2026-12-15",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/15/kitacon-unit-wins-rm82mil-sepang-project",
+        "caution": "The Bursa filing is dated 14 Dec. The Star article is dated 15 Dec.",
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 82000000,
+        "counterparty": "Mitraland Wawasan Development Sdn Bhd"
+      },
+      {
+        "company": "Hibiscus Petroleum Bhd",
+        "stock_code": "HIBISCS",
+        "category": "contract",
+        "headline": "Hibiscus deepens Brunei push with RM1.47bil JV",
+        "summary": "Hibiscus entered a share subscription deal with Mahkota Meridian Sdn Bhd, an indirect subsidiary of the Brunei Investment Agency. Mahkota will invest RM737.43m: RM116.43m in new shares plus up to RM621m in CRPS, priced at RM3 per share. It would hold about 25% after full conversion. The proceeds fund a 50:50 JV with another BIA unit, a pool of about RM1.47bil to acquire and develop upstream oil and gas assets in Brunei. Hibiscus would be the operator.",
+        "date": "2026-12-15",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/15/hibiscus-deepens-brunei-push-with-rm147bil-jv",
+        "caution": "The filing was on 14 Dec. The deal needs shareholder, lender, Bursa and Bank Negara approvals, with completion targeted for 1H2027. The RM737.43m is an equity subscription. The JV pool is up to RM1.47bil in total.",
+        "deal_type": "jv",
+        "binding": true,
+        "value_rm": 737430000,
+        "counterparty": "Mahkota Meridian Sdn Bhd / Brunei Investment Agency"
+      }
+    ],
+    "positive": [
+      {
+        "company": "SNS Network Technology Bhd",
+        "stock_code": "SNS",
+        "category": "positive",
+        "headline": "SNS Network 3Q profit more than doubles, declares 0.35 sen dividend",
+        "summary": "3QFY2027 net profit rose 148.7% to RM25.1m from RM10.09m. Revenue rose 184% to RM1.095bil on commercial-channel orders and higher store sales. It declared a 0.35 sen second interim dividend.",
+        "date": "2026-12-15",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/829874",
+        "caution": "Nine-month net profit is slightly down 0.48% to RM40.7m, and nine-month revenue is down 20.8%."
+      },
+      {
+        "company": "Gamuda Bhd",
+        "stock_code": "GAMUDA",
+        "category": "positive",
+        "headline": "Gamuda's Engineering Expansion Lifts 1Q Net Profit 20 Pct To RM257 Mln",
+        "summary": "1QFY2027 net profit rose about 20% to RM257m. Construction pre-tax earnings rose 64% to RM320m. The order book is RM65bil, and it declared a 5 sen interim dividend.",
+        "date": "2026-12-15",
+        "source_name": "Bernama (BernamaBiz)",
+        "source_url": "https://www.bernamabiz.com/news.php?id=2648459",
+        "caution": "This is solid growth rather than a record or surge. The dividend is unchanged from a year earlier, per The Edge recap."
+      },
+      {
+        "company": "Johan Holdings Bhd",
+        "stock_code": "JOHAN",
+        "category": "positive",
+        "headline": "Johan swings back to RM4.4mil profit, tax credits drive turnaround",
+        "summary": "Johan returned to profit in 1QFY2027 after a loss a year earlier. The swing was driven mainly by deferred tax liability reversals (tax credits of about RM5.2m from continuing and about RM6m from discontinued operations). Revenue fell to RM2.18m from RM2.37m.",
+        "date": "2026-12-15",
+        "source_name": "New Straits Times (Business Times)",
+        "source_url": "https://www.nst.com.my/business/corporate/2026/12/1599854/johan-swings-back-rm44mil-profit-tax-credits-drive-turnaround",
+        "caution": "The turnaround is tax-driven, not operational. NST reports RM4.399m profit against a RM5.96m loss. The Star reports RM5.97m against a RM3.97m loss, probably a different measure (total vs attributable). Treat figures with care."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Apollo Food Holdings Bhd",
+        "stock_code": "APOLLO",
+        "category": "negative",
+        "headline": "Apollo Food profit falls 72% on distribution revamp disruptions, higher costs",
+        "summary": "2QFY2027 net profit fell 71.5% to RM2.12m from RM7.45m, the weakest quarterly profit since June 2018. Revenue fell almost 10% to RM67.77m. The company blamed disruption from its distribution revamp and higher costs. First-half profit is down 34.2%.",
+        "date": "2026-12-15",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/829872",
+        "caution": "It still declared a 10 sen interim dividend. Management describes the disruption as short-term.",
+        "negative_type": "earnings_decline"
+      }
+    ],
+    "recommended": []
+  }
+}
