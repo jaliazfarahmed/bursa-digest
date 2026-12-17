@@ -1,0 +1,181 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-17",
+  "updated_at": "2026-12-17T10:10:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Sum Technology Bhd",
+        "stock_code": "SUM",
+        "category": "contract",
+        "headline": "Sum Technology secures RM8.8mil Philippines aviation hangar order",
+        "summary": "Subsidiary Sum System Solution accepted a purchase order (US$2.1mil / RM8.8mil) to supply and deliver materials, tools, equipment and technical expertise for an aviation hangar in the Philippines; 20% down payment, 10% retention for 12 months. Second job for the same project after one announced Nov 18. Expected to contribute positively to FY2027 earnings.",
+        "date": "2026-12-16",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/16/sum-technology-secures-rm88mil-philippines-order",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 8800000,
+        "counterparty": "First Orient Development & Construction Corp"
+      },
+      {
+        "company": "Nestcon Bhd",
+        "stock_code": "NESTCON",
+        "category": "contract",
+        "headline": "Nestcon unit secures RM160.1mil KL condominium construction contract",
+        "summary": "Nestcon Builders accepted a letter of award for main building works of a 40-storey condominium block at Jalan Kiara 5, KL; 30-month completion from commencement (notified within 3 months of LOA). Lifts YTD job wins to four contracts worth RM638.6mil (per The Edge).",
+        "date": "2026-12-16",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830009",
+        "caution": "Duration: 30 months. The Star's trading-ideas recap cites different YTD job-win totals (RM838mn) than The Edge (RM638.6mil); not used.",
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 160100000,
+        "counterparty": "Modern Plus Sdn Bhd"
+      },
+      {
+        "company": "Chin Hin Group Bhd",
+        "stock_code": "CHINHIN",
+        "category": "contract",
+        "headline": "Chin Hin unit Kayangan Kemas bags RM247mil Cyberjaya hospital contract",
+        "summary": "95%-owned Kayangan Kemas accepted a letter of award to build an 11-storey, 156-bed private hospital in Bandar Cyberjaya, Selangor.",
+        "date": "2026-12-16",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/16/chin-hin-subsidiary-secures-rm247mil-cyberjaya-hospital-contract",
+        "caution": "Award was first reported by The Star/The Edge on Dec 15; this Bernama-sourced Star article is dated Dec 16. Duration not stated.",
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 247000000,
+        "counterparty": "Avisena East Sdn Bhd"
+      },
+      {
+        "company": "Eco World Development Group Bhd",
+        "stock_code": "ECOWLD",
+        "category": "contract",
+        "headline": "EcoWorld signs MoU with TNB Genco to explore off-grid gas-fired power plant at Malaysia Vision Valley 2.0",
+        "summary": "MoU with TNB Power Generation to explore an off-grid gas-fired power plant for businesses in Malaysia Vision Valley 2.0, Negeri Sembilan; will assess size, cost, commercial terms and timeline. No value disclosed; proceeding depends on feasibility studies and actual demand.",
+        "date": "2026-12-16",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/829969",
+        "caution": "Non-binding exploratory MoU; no value or duration.",
+        "deal_type": "mou",
+        "binding": false,
+        "value_rm": null,
+        "counterparty": "TNB Power Generation Sdn Bhd (Tenaga Nasional)"
+      },
+      {
+        "company": "WTK Holdings Bhd",
+        "stock_code": "WTK",
+        "category": "contract",
+        "headline": "WTK proposes RM1.2bil acquisition of two Wong family-linked plantation companies",
+        "summary": "Proposes to buy 100% of Southwind Plantation for RM1.09bil from WTK Realty and, via WTK Glory, 70% of Oxford Glory for RM114mil; planted oil palm area up 78.7% to 45,205ha. Funding: ~RM900mil sukuk, internal funds, rights issue up to RM150mil. Needs non-interested shareholder approval; completion targeted 1H2027.",
+        "date": "2026-12-16",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830044",
+        "caution": "Related-party, conditional on shareholder approval and on Datin Kathryn Ma Wai Fong and children withdrawing legal claims. value_rm = RM1.09bil + RM114mil (headline says RM1.2bil).",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 1204000000,
+        "counterparty": "WTK Realty Sdn Bhd (Southwind Plantation); Oxford Glory Sdn Bhd shareholders"
+      },
+      {
+        "company": "Harn Len Corporation Bhd",
+        "stock_code": "HARNLEN",
+        "category": "contract",
+        "headline": "Harn Len buys 80% of Hong Kong Shama Hollywood serviced apartment block",
+        "summary": "Harn Len takes 80% (RM86.05mil) of a 14-storey serviced apartment block on Hollywood Road, Central, Hong Kong, jointly with Scope Industries (20%); total HK$203.8mil / RM107.57mil. No shareholder approval needed; completion by Jan 28, 2027.",
+        "date": "2026-12-16",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830034",
+        "caution": "value_rm is Harn Len's 80% share; total deal RM107.57mil. Not expected to materially affect FY2027 earnings.",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 86050000,
+        "counterparty": "Giant Fortune (HK) Ltd"
+      },
+      {
+        "company": "Scope Industries Bhd",
+        "stock_code": "SCOPE",
+        "category": "contract",
+        "headline": "Scope Industries buys 20% of Hong Kong Shama Hollywood property",
+        "summary": "Scope takes the remaining 20% interest (RM21.51mil) in the Hollywood Road serviced apartment block alongside Harn Len; completion by Jan 28, 2027.",
+        "date": "2026-12-16",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830034",
+        "caution": "value_rm is Scope's share only.",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 21510000,
+        "counterparty": "Giant Fortune (HK) Ltd"
+      },
+      {
+        "company": "Signature Alliance Group Bhd",
+        "stock_code": "SAG",
+        "category": "contract",
+        "headline": "Signature Alliance to buy 7.59-acre Petaling Jaya industrial land for RM75mil",
+        "summary": "Proposed acquisition of leasehold land and buildings from Hong Leong Industries for RM75mil for new HQ/production facility and an industrial-commercial hub with est. GDV RM863.1mil, diversifying into property development. Needs SAG shareholder approval; completion expected 3Q2027.",
+        "date": "2026-12-16",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830061",
+        "caution": "Subject to shareholder approval. Also covered by The Star on Dec 17 (https://www.thestar.com.my/business/business-news/2026/12/17/signature-alliance-in-pj-land-buy).",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 75000000,
+        "counterparty": "Hong Leong Industries Bhd"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Top Glove Corporation Bhd",
+        "stock_code": "TOPGLOV",
+        "category": "positive",
+        "headline": "Top Glove 1Q net profit nearly triples to RM106.44mil",
+        "summary": "1QFY2027 (ended Nov 30, 2026) net profit RM106.44mil vs RM38.58mil; revenue +39.7% to RM1.23bil on 18% higher sales volume, better margins and efficiency.",
+        "date": "2026-12-16",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/16/top-glove-net-profit-jumps-to-rm10644mil-in-1q-on-improved-profit-margins-sales-volume",
+        "caution": null
+      },
+      {
+        "company": "Cypark Resources Bhd",
+        "stock_code": "CYPARK",
+        "category": "positive",
+        "headline": "Cypark books second straight quarterly profit, RM10.42mil in 2Q",
+        "summary": "2QFY2027 net profit RM10.42mil vs net loss RM15.53mil a year earlier; revenue +276.2% to RM173.77mil; 1H net profit RM16.12mil vs RM34.13mil loss.",
+        "date": "2026-12-16",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830045",
+        "caution": "Turnaround on higher construction activity."
+      },
+      {
+        "company": "HI Mobility Bhd",
+        "stock_code": "HI",
+        "category": "positive",
+        "headline": "HI Mobility 3Q net profit up 7.2% to RM20.1mil, declares 1 sen dividend",
+        "summary": "3QFY2027 net profit RM20.1mil, revenue +29.3% to RM150.95mil; interim dividend 1 sen/share payable Feb 2, 2027; 9M net profit +6.9% to RM53.53mil.",
+        "date": "2026-12-16",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830010",
+        "caution": "Modest growth; included mainly for the dividend."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Hiap Teck Venture Bhd",
+        "stock_code": "HIAPTEK",
+        "category": "negative",
+        "headline": "Hiap Teck 1Q net profit falls 36% to RM27.9mil",
+        "summary": "Q1 FY2027 (ended Oct 31, 2026) net profit fell 36% to RM27.9mil from RM43.5mil; EPS 1.6 sen vs 2.5 sen. Revenue rose 22% to RM470.6mil, but share of profit from equity-accounted investees fell 44% to RM20mil on an adverse FX swing at the JV.",
+        "date": "2026-12-16",
+        "source_name": "New Straits Times",
+        "source_url": "https://www.nst.com.my/business/corporate/2026/12/1600716/hiap-teck-quarterly-profit-falls-36pc-rm28mil",
+        "caution": "Drop driven by unrealised FX at JV level; operating profit improved.",
+        "negative_type": "earnings_decline"
+      }
+    ],
+    "recommended": []
+  }
+}
