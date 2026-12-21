@@ -1,0 +1,175 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-21",
+  "updated_at": "2026-12-21T10:50:15+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "TT Vision Holdings Bhd",
+        "stock_code": "TTVHB",
+        "category": "contract",
+        "headline": "TT Vision bags RM4.61mil India solar cell consultancy contract",
+        "summary": "Secured a consultancy services agreement worth RM4.61mil with an India-based solar cell manufacturer, covering commissioning support, process optimisation and performance improvement for one 1.0GW TOPCon solar cell production line in India. Marks the group's entry into consultancy for solar cell production line ramp-up.",
+        "date": "2026-12-18",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/18/tt-vision-bags-rm461mil-india-contract",
+        "caution": "Client not named; duration not stated.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 4610000,
+        "counterparty": "India-based solar cell manufacturer (unnamed)"
+      },
+      {
+        "company": "Reservoir Link Energy Bhd",
+        "stock_code": "RL",
+        "category": "contract",
+        "headline": "Reservoir Link Energy bags two-year work order from PETRONAS Carigali",
+        "summary": "Wholly owned Reservoir Link Sdn Bhd was awarded a two-year work order by PETRONAS Carigali Sdn Bhd on Oct 21, 2026 for light-weight well unloading and flowback services at jack-up rigs, floating facilities and production facilities. Value not disclosed and based on actual work executed; expected to contribute positively to FY2027 earnings and over the two-year period. A formal contract is to be executed within 30 days of the award.",
+        "date": "2026-12-18",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830309",
+        "caution": "Duration: 2 years. Value not disclosed. Formal contract still to be executed. Auditor flagged going-concern uncertainty on Nov 24, 2026.",
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": null,
+        "counterparty": "PETRONAS Carigali Sdn Bhd"
+      },
+      {
+        "company": "Datasonic Group Bhd",
+        "stock_code": "DATASONIC",
+        "category": "contract",
+        "headline": "Datasonic secures further two-year extension for RM140mil foreign worker card supply contract",
+        "summary": "Wholly owned Datasonic Technologies Sdn Bhd accepted a letter of extension dated Dec 16, 2026 for its iKad supply contract with the Home Affairs Ministry, extending it by 24 months from May 1, 2027 to April 30, 2029. The original RM140mil contract was awarded in October 2022. No change to item value, quantity or ceiling value. Second extension; expected to contribute positively to earnings from FY2028.",
+        "date": "2026-12-18",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830353",
+        "caution": "Extension of an existing contract, not a new award. RM140mil is the original contract value; extension value not separately stated. Duration: 24 months (May 1, 2027 to April 30, 2029).",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 140000000,
+        "counterparty": "Ministry of Home Affairs (Immigration Department of Malaysia)"
+      },
+      {
+        "company": "Focus Point Holdings Bhd",
+        "stock_code": "FOCUSP",
+        "category": "contract",
+        "headline": "Focus Point to acquire Seremban industrial land from Sime Darby Property for RM8.36mil",
+        "summary": "Wholly owned subsidiary entered into a sale and purchase agreement with Sime Darby Property to acquire about 12,947 sq m (3.2 acres) of freehold industrial land, Lot I1-C-14 in Vision Business Park Phase II-C, Mukim Labu, Seremban, Negeri Sembilan, for RM8.36mil (RM645.93 per sq m). Intended to support future expansion; no immediate development earmarked. To be funded by internally generated funds and bank borrowings.",
+        "date": "2026-12-20",
+        "source_name": "Business Today",
+        "source_url": "https://www.businesstoday.com.my/2026/12/20/focus-point-to-acquire-seremban-land-from-sime-darby-properties-for-rm8-million/",
+        "caution": "Land acquisition announced to Bursa on Dec 18, 2026; Business Today report published Dec 20. Vendor is Sime Darby Property.",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 8360000,
+        "counterparty": "Sime Darby Property"
+      },
+      {
+        "company": "Sunview Group Bhd",
+        "stock_code": "SUNVIEW",
+        "category": "contract",
+        "headline": "Sunview targets 1GW solar and 2,000MWh battery projects through strategic partnerships",
+        "summary": "Pursuing up to 1GW of solar projects and 500MW/2,000MWh of battery energy storage under the Corporate Renewable Energy Supply Scheme through strategic collaborations with local and international partners, including Worldwide Holdings, Eden Inc, Huawei, Trina Solar units and Sungrow. Private equity firm Crewstone International indicated potential equity investment and support of up to RM1bil under a non-binding letter of support. Collaborations expected to be effected by 1Q2027, subject to negotiations, approvals and conditions.",
+        "date": "2026-12-18",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830380",
+        "caution": "Not yet binding. Strategic collaborations and a non-binding letter of support; the RM1bil is not a firm funding commitment and capacity targets are not secured orders.",
+        "deal_type": "mou",
+        "binding": false,
+        "value_rm": null,
+        "counterparty": "Crewstone International, Worldwide Holdings, Eden Inc, Huawei Technologies (Malaysia) and other partners"
+      },
+      {
+        "company": "Eden Inc Bhd",
+        "stock_code": "EDEN",
+        "category": "contract",
+        "headline": "Eden Inc forms strategic alliance with Sunview to explore solar and battery storage development",
+        "summary": "Entered into a strategic business alliance with Sunview Group Bhd to explore developing solar PV plants with battery energy storage under renewable energy programmes including CRESS. Eden will identify sites and facilitate regulatory applications, while Sunview leads submissions, technical studies and off-taker negotiations. A 760-acre industrial tract in Gebeng, Kuantan, owned with a related company, is among potential locations.",
+        "date": "2026-12-18",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/18/eden-sunview-to-explore-solar-and-battery-storage-development",
+        "caution": "Not yet binding. Exploratory alliance; no project award, value or duration disclosed.",
+        "deal_type": "mou",
+        "binding": false,
+        "value_rm": null,
+        "counterparty": "Sunview Group Bhd"
+      }
+    ],
+    "positive": [
+      {
+        "company": "ICT Zone Asia Bhd",
+        "stock_code": "ICTZONE",
+        "category": "positive",
+        "headline": "ICT Zone's 3Q profit rises 29% to highest since ACE Market transfer",
+        "summary": "Quarter ended Oct 31, 2026 (3QFY2027): net profit rose 29.3% to RM5.69mil from RM4.40mil a year earlier, its highest quarterly net profit since transferring to the ACE Market in June 2025; revenue climbed 31.2% to RM54.09mil from RM41.23mil. Driven by technology financing and ICT hardware and software trading. Nine-month net profit up 24.6% to RM14.43mil. No dividend declared.",
+        "date": "2026-12-18",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830316",
+        "caution": null
+      },
+      {
+        "company": "Kein Hing International Bhd",
+        "stock_code": "KEINHIN",
+        "category": "positive",
+        "headline": "Kein Hing quarterly profit attributable to owners rises 43% to RM5.58mil",
+        "summary": "Quarter ended Oct 31, 2026 (2QFY2027): profit attributable to ordinary equity holders rose to RM5.58mil from RM3.91mil a year earlier, up about 43%; profit for the period RM6.73mil vs RM4.53mil. Revenue slipped to RM79.53mil from RM82.49mil. Six-month attributable profit RM13.04mil vs RM10.06mil. No dividend declared.",
+        "date": "2026-12-18",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11719669",
+        "caution": "Profit rose despite lower revenue."
+      },
+      {
+        "company": "PT Resources Holdings Bhd",
+        "stock_code": "PTRB",
+        "category": "positive",
+        "headline": "PT Resources returns to marginal profit as revenue rises to RM148mil",
+        "summary": "Quarter ended Oct 31, 2026 (2QFY2027): profit after tax of RM143,000, returning to profit from a loss before tax of RM14.7mil in the corresponding quarter, which included RM17.8mil of fire-related expenses. Revenue rose 9.5% to RM148.1mil from RM135.2mil. Gross profit fell to RM7.3mil from RM11.4mil and gross margin narrowed to 4.9% from 8.4%.",
+        "date": "2026-12-20",
+        "source_name": "Business Today",
+        "source_url": "https://www.businesstoday.com.my/2026/12/20/pt-resources-returns-to-marginal-profit-as-revenue-rises-to-rm148-million/",
+        "caution": "Turnaround is marginal (RM0.14mil profit after tax) and helped by the absence of prior-year fire-related expenses; margins remain under pressure. Results announced Dec 18."
+      }
+    ],
+    "negative": [
+      {
+        "company": "MCE Holdings Bhd",
+        "stock_code": "MCEHLDG",
+        "category": "negative",
+        "headline": "MCE Holdings' 1Q net profit nearly halves amid higher costs",
+        "summary": "Quarter ended Oct 31, 2026 (1QFY2027): net profit fell 49.6% to RM2.11mil from RM4.19mil a year earlier, due to higher raw material costs, unfavourable foreign exchange and expenses from scaling up production at its Serendah MCE Auto Hub. Revenue rose 22.8% to RM48.52mil from RM39.52mil.",
+        "date": "2026-12-18",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830377",
+        "caution": null,
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "ES Sunlogy Bhd",
+        "stock_code": "SUNLOGY",
+        "category": "negative",
+        "headline": "ES Sunlogy 1Q net profit falls 49% to RM1.68mil on higher material costs",
+        "summary": "Quarter ended Oct 31, 2026 (1QFY2027): net profit declined 49% year-on-year to RM1.68mil, as higher commodity prices raised material costs and lower-margin trading revenue compressed margins. Revenue rose 29% to RM82.6mil. Profit after tax of RM1.28mil was down 61% from RM3.29mil a year earlier, though the group returned to profit from a RM5.66mil loss in the preceding quarter.",
+        "date": "2026-12-18",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/18/es-sunlogy-remains-cautiously-optimistic-after-1q-net-profit-dip",
+        "caution": "Year-on-year decline; quarter-on-quarter the group returned to profit after a preceding-quarter loss.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "Zetrix AI Bhd",
+        "stock_code": "ZETRIX",
+        "category": "negative",
+        "headline": "Zetrix AI's sukuk trustee seeks to intervene in Bursa's unpaid dividend suit",
+        "summary": "Pacific Trustees Bhd, trustee of Zetrix AI's RM2bil sukuk programme, applied to the Kuala Lumpur High Court to intervene in Bursa Malaysia Securities' suit against the company over outstanding FY2025 final dividends of 2.89 sen per share. The court has yet to rule on the application. Hearing of Bursa's suit brought forward to Dec 21 from Dec 22. Zetrix AI previously defaulted on sukuk payments due Nov 6 and Nov 30.",
+        "date": "2026-12-18",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830374",
+        "caution": "Follow-up to Bursa's Dec 7 suit, which was covered in the Dec 10 digest. Intervention application not yet decided.",
+        "negative_type": "legal"
+      }
+    ],
+    "recommended": []
+  }
+}
