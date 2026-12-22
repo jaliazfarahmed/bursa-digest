@@ -1,0 +1,153 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-22",
+  "updated_at": "2026-12-22T10:24:58+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Tuju Setia Bhd",
+        "stock_code": "TJSETIA",
+        "category": "contract",
+        "headline": "Tuju Setia bags RM452.05mil subcontract for Women and Child Hospital Block in Melaka",
+        "summary": "Wholly owned Pembinaan Tuju Setia Sdn Bhd accepted a letter of award from Naluri Rezeki Sdn Bhd on Dec 21, 2026 for subcontract works covering the design, construction, completion, testing and commissioning of the Women and Child Hospital Block in Melaka Tengah, Melaka. The subcontract is valued at RM452.05mil for 59 months starting December 2026. Expected to contribute positively to earnings and net assets per share from FY2027 until completion. The Edge said the group had an unbilled order book of RM2.1bil as at Sept 30, 2026.",
+        "date": "2026-12-21",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/830570",
+        "caution": "Subcontract, not main contract. Duration: 59 months from December 2026. Contract value is about seven times the company's market capitalisation.",
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 452050000,
+        "counterparty": "Naluri Rezeki Sdn Bhd"
+      },
+      {
+        "company": "Exsim Hospitality Bhd",
+        "stock_code": "EXSIMHB",
+        "category": "contract",
+        "headline": "Exsim Hospitality unit wins two plumbing subcontracts worth RM40.24mil in Johor Bahru",
+        "summary": "Wholly owned Exsim Concepto Sdn Bhd secured two nominated subcontracts totalling RM40.24mil from Binastra Builders Sdn Bhd for the supply, installation, testing and commissioning of cold water and sanitary plumbing works at a proposed 63-storey service apartment development in Johor Bahru: RM20.84mil for Package 2A (Podium, Tower A and Tower B) and RM19.40mil for Package 2B (Tower C, Tower D and infra works). Both letters of award were accepted on Dec 21, 2026. Each package's main contract runs 34 months.",
+        "date": "2026-12-22",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/22/exsim-hospitality-in-rm40mil-job-win",
+        "caution": "Two subcontracts awarded on Dec 21, 2026 (Package 2A RM20,840,000; Package 2B RM19,401,500). Main contractor Binastra Builders is a unit of Binastra Corp.",
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 40241500,
+        "counterparty": "Binastra Builders Sdn Bhd"
+      },
+      {
+        "company": "Propel Global Bhd",
+        "stock_code": "PGB",
+        "category": "contract",
+        "headline": "Propel Global accepts RM3.29mil letter of award for Kuching housing infrastructure works",
+        "summary": "Subsidiary Best Wide Engineering (M) Sdn Bhd accepted a letter of award on Dec 21, 2026 from related party Petra Jaya Properties Sdn Bhd for civil engineering and infrastructure works for a residential housing development in Kuching, Sarawak, worth RM3.29mil. Works comprise piling, drainage, road construction, retention pond, retaining structures and sewerage works, expected to commence on Dec 21, 2026 and be completed by April 1, 2028.",
+        "date": "2026-12-22",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/22/propel-global-bags-contract-in-kuching",
+        "caution": "Related party transaction. Duration: Dec 21, 2026 to April 1, 2028.",
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 3290000,
+        "counterparty": "Petra Jaya Properties Sdn Bhd (related party)"
+      },
+      {
+        "company": "Techbond Group Bhd",
+        "stock_code": "TECHBND",
+        "category": "contract",
+        "headline": "Techbond to acquire Seremban industrial land from Sime Darby Property unit for RM8.75mil",
+        "summary": "Wholly owned Techbond Manufacturing Sdn Bhd entered into a sale and purchase agreement on Dec 21, 2026 with Sime Darby Property (Vision Business Park) Sdn Bhd to acquire a 13,545 sq m piece of freehold industrial land in Mukim Labu, Seremban, Negeri Sembilan for RM8,748,888. The land is acquired primarily for investment, while giving flexibility for future business expansion. Not expected to have any material impact on gearing for FY2027.",
+        "date": "2026-12-22",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/22/techbond-to-buy-rm87mil-seremban-land",
+        "caution": "Land acquisition for investment, not an operating contract. Vendor is a Sime Darby Property subsidiary.",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 8748888,
+        "counterparty": "Sime Darby Property (Vision Business Park) Sdn Bhd"
+      },
+      {
+        "company": "BMS Holdings Bhd",
+        "stock_code": "BMS",
+        "category": "contract",
+        "headline": "BMS Holdings in RM33.9mil joint venture and property deal with Sing Mee for Klang Valley expansion",
+        "summary": "Entered into a letter of intent with Sing Mee Co (M) Sdn Bhd on Dec 21, 2026 for a proposed joint venture in the trading, distribution and supply of tiles and building materials in the Klang Valley, with total proposed investment of RM33.9mil. The JV company, proposed to be named Sing Mee BMS (1945) Sdn Bhd, would be 55%-owned by BMS, which will invest RM6.9mil for its stake and subscribe for RM1mil in preference shares. Wholly owned Jubin BMS Asset Sdn Bhd would acquire three Sing Mee properties for RM26mil and lease them to the JV, which would also buy about RM8mil of Sing Mee inventory.",
+        "date": "2026-12-22",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/22/bms-holdings-in-rm339mil-sing-mee-partnership",
+        "caution": "Not yet binding. Based on a letter of intent for a proposed JV and proposed property acquisitions.",
+        "deal_type": "jv",
+        "binding": false,
+        "value_rm": 33900000,
+        "counterparty": "Sing Mee Co (M) Sdn Bhd"
+      },
+      {
+        "company": "Pertama Digital Bhd",
+        "stock_code": "PERTAMA",
+        "category": "contract",
+        "headline": "Pertama Digital unit signs 36-month government agreement to operate e-Jamin online bail system",
+        "summary": "Subsidiary Dapat Vista (M) Sdn Bhd signed a service agreement on Dec 21, 2026 with the Government of Malaysia, represented by the Office of the Chief Registrar of the Federal Court, to provide, operate, maintain, update and enhance the e-Jamin online court bail payment system. The agreement runs 36 months from Jan 1, 2027 to Dec 31, 2029. Services are provided at no cost to the government; Dapat Vista is entitled solely to returns from permitted investments (fixed deposits) and interest on bail deposit and investment accounts. No material impact on FY2026 earnings.",
+        "date": "2026-12-21",
+        "source_name": "New Straits Times",
+        "source_url": "https://www.nst.com.my/business/corporate/2026/12/1603644/pertama-digital-unit-secures-govt-deal-e-jamin-bail-system",
+        "caution": "Formal agreement following Dapat Vista's acceptance of a Letter of Consent to Appointment announced Dec 2, 2026. No contract sum; revenue comes from investment returns on bail monies. Duration: 36 months (Jan 1, 2027 to Dec 31, 2029). Dapat Vista is 20%-owned by HeiTech Padu.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": null,
+        "counterparty": "Government of Malaysia (Office of the Chief Registrar of the Federal Court)"
+      }
+    ],
+    "positive": [
+      {
+        "company": "LPC Group Bhd",
+        "stock_code": "LPCGRP",
+        "category": "positive",
+        "headline": "LPC Group first-half profit attributable to owners more than quadruples to RM3.05mil",
+        "summary": "Half year ended Oct 31, 2026 (1HFY2027): profit attributable to ordinary equity holders of the parent rose to RM3.05mil from RM0.73mil a year earlier, and profit for the period rose to RM2.96mil from RM0.73mil. Profit before tax RM4.00mil vs RM1.22mil. Revenue fell to RM22.82mil from RM25.47mil. Basic EPS 0.80 sen vs 0.54 sen. No dividend declared.",
+        "date": "2026-12-21",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11720150",
+        "caution": "Profit rose despite lower revenue. EPS growth (about 48%) is much smaller than attributable profit growth (about 317%), suggesting a change in share base. Reasons for the profit increase are in the attached report, which was not accessible."
+      }
+    ],
+    "negative": [
+      {
+        "company": "PMCK Bhd",
+        "stock_code": "PMCK",
+        "category": "negative",
+        "headline": "PMCK 2Q net profit plunges 61% to RM2.27mil",
+        "summary": "Quarter ended Oct 31, 2026 (2QFY2027): net profit fell 61.2% to RM2.27mil from RM5.83mil a year earlier. Revenue fell 3.02% to RM24.65mil from RM25.42mil, mainly due to lower inpatient revenue following a slight decline in admissions (excluding Health Ministry Hospital Services Outsourcing Programme cases) and lower outpatient revenue on fewer visits. Six-month net profit fell 20.8% to RM5.32mil from RM6.72mil, while six-month revenue edged up 0.77% to RM47.54mil. No dividend declared.",
+        "date": "2026-12-21",
+        "source_name": "New Straits Times",
+        "source_url": "https://www.nst.com.my/business/corporate/2026/12/1603669/pmcks-q2-net-profit-falls-61pct",
+        "caution": "Business Today headline says 62% drop.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "United Malacca Bhd",
+        "stock_code": "UMCCA",
+        "category": "negative",
+        "headline": "United Malacca 2Q net profit falls 25.6% to RM41.2mil on lower FFB output",
+        "summary": "Quarter ended Oct 31, 2026 (2QFY2027): net profit fell 25.6% to RM41.2mil from RM55.4mil a year earlier, while revenue declined 15.8% to RM202mil from RM240mil. First-half net profit fell 21.6% to RM73mil, with revenue down 11.6%, mainly due to a 13% decline in fresh fruit bunch production as weaker output from Malaysian estates offset higher Indonesian production. Declared a higher first interim dividend of 20 sen per share (vs 7 sen a year earlier), payable Jan 29, 2027.",
+        "date": "2026-12-22",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/22/united-malacca-2q27-net-profit-at-rm412mil",
+        "caution": "Mixed: profit fell, but the interim dividend was raised to 20 sen from 7 sen. Results announced Dec 21, 2026.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "EVD Bhd",
+        "stock_code": "EVD",
+        "category": "negative",
+        "headline": "EVD subsidiary served with winding-up petition over RM317,130 debt",
+        "summary": "Wholly owned EVD Engineering Sdn Bhd was served on Dec 21, 2026 with a winding-up petition dated Dec 16, 2026 by Kamarul Fadzli Merican bin Ahmad Merican (trading as Darul Global Resources), who alleged the subsidiary failed to settle RM317,130.50 within 21 days of a statutory notice dated Oct 28, 2026. EVD said the subsidiary is not a major subsidiary and the petition is not expected to have a material financial impact apart from the potential liability, nor any operational impact. Case management is fixed for Jan 19, 2027 and the hearing for Feb 17, 2027.",
+        "date": "2026-12-21",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11720304",
+        "caution": "Petition against a non-major wholly owned subsidiary, not the listed company itself; amount is small (RM317,130.50). Petition, not a winding-up order.",
+        "negative_type": "legal"
+      }
+    ],
+    "recommended": []
+  }
+}
