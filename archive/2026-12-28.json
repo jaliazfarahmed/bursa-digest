@@ -1,0 +1,96 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-28",
+  "updated_at": "2026-12-28T10:31:19+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Sime Darby Property Bhd",
+        "stock_code": "SIMEPROP",
+        "category": "contract",
+        "headline": "SimeProp wins Economy Ministry approval for RM160mil Wisma UniRazak and RM418.5mil Kulai land acquisitions",
+        "summary": "Secured the Economy Ministry's approval, via letters dated Dec 23, 2026, for its proposed RM160mil acquisition of Wisma Universiti Tun Abdul Razak from Permodalan Nasional Bhd. All other conditions precedent were fulfilled, making the sale and purchase agreement unconditional. The 0.59ha Jalan Tun Razak site is planned for a premium mixed-use redevelopment with an estimated GDV of RM900mil, targeted for launch in 2028. In a separate filing, it also secured ministry approval for its proposed RM418.5mil acquisition of two freehold land parcels in Kulai, Johor, from SD Guthrie Bhd.",
+        "date": "2026-12-25",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/25/simeprop-wins-approval-for-property-acquisition",
+        "caution": "Two separate deals (RM160mil and RM418.5mil; value shown is the combined total). Approvals received; completion not yet announced.",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 578500000,
+        "counterparty": "Permodalan Nasional Bhd; SD Guthrie Bhd (Kulai land)"
+      },
+      {
+        "company": "Petronas Gas Bhd",
+        "stock_code": "PETGAS",
+        "category": "contract",
+        "headline": "Petronas Gas investing RM370mil in LNG waste-cold-energy conversion project",
+        "summary": "Investing RM370mil in Malaysia's first project to turn waste cold energy from LNG regasification into industrial gases, opening a new revenue stream. PG Cold Energy 1 in Pengerang produces nitrogen, oxygen and argon via an air separation unit and began commercial operations about 20 days before the interview. A business partner rents the facility and markets the gases; contribution is still small relative to the group.",
+        "date": "2026-12-27",
+        "source_name": "NST",
+        "source_url": "https://www.nst.com.my/business/corporate/2026/12/1607495/petronas-gas-investing-rm370mil-lng-waste-cold-energy-conversion",
+        "caution": "RM370mil is the investment, not a contract award. The business partner is not named.",
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": 370000000,
+        "counterparty": null
+      },
+      {
+        "company": "JAG Bhd",
+        "stock_code": "JAG",
+        "category": "contract",
+        "headline": "JAG plans RM36.9mil land purchase in HICOM, Shah Alam for end-of-life electronics recycling",
+        "summary": "Proposed RM36.9mil purchase of land in HICOM, Shah Alam, to expand into recovering materials from retired servers, solar panels and EV batteries. The sum covers the land only; JAG intends to fund 90% with bank borrowings, and plant capex is still under consideration. Chairperson Datin Stacey Tan said Q3 revenue rose 89.4% to RM109.2mil and net profit was RM4.4mil, reversing a RM553,000 loss a year earlier.",
+        "date": "2026-12-28",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/28/jag-sets-sights-on-expansion-with-latest-land-buy",
+        "caution": "Proposed purchase, not completed; seller and agreement status not stated in the article.",
+        "deal_type": "acquisition",
+        "binding": false,
+        "value_rm": 36900000,
+        "counterparty": null
+      }
+    ],
+    "positive": [],
+    "negative": [
+      {
+        "company": "Chin Teck Plantations Bhd",
+        "stock_code": "CHINTEK",
+        "category": "negative",
+        "headline": "Chin Teck Plantations FY26 net profit falls 53% to RM93.53mil; FY26 dividend down 37%",
+        "summary": "FY26 net profit fell 53.35% to RM93.53mil from RM200.51mil, with revenue down 12.59% to RM270.51mil, on softer plantation revenue and a lower share of results from associate West Synergy. No final dividend was recommended; special and interim dividends totalling 32 sen for FY26 were 37.25% below 51 sen in FY25. It subsequently declared an 8 sen interim and 9 sen special dividend for FY27, payable Jan 21, 2027.",
+        "date": "2026-12-28",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/28/chin-teck-plantations-expects-crude-palm-oil-prices-to-stay-elevated",
+        "caution": "Figures are from the 2026 annual report. The new FY27 interim and special dividends are a partial offset.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "Malayan Banking Bhd",
+        "stock_code": "MAYBANK",
+        "category": "negative",
+        "headline": "Maybank Singapore cyberattack triggers unauthorised transfers from 138 accounts totalling S$227,000",
+        "summary": "Maybank's Singapore web banking platform suffered a cybersecurity incident. Of 1,160 customers affected, 138 had unauthorised fund transfers totalling S$227,000; the bank said it would reimburse them. It detected unusual activities on Dec 24 and restricted web banking access from Dec 25. The Monetary Authority of Singapore is following up on investigations and remediation.",
+        "date": "2026-12-28",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831087",
+        "caution": "Cybersecurity incident at the Singapore operations, not a regulatory sanction. Loss amount is small relative to the group.",
+        "negative_type": "regulatory"
+      },
+      {
+        "company": "Straits Energy Resources Bhd",
+        "stock_code": "STRAITS",
+        "category": "negative",
+        "headline": "Straits Energy reaches payment arrangement with IFS Capital over disputed alleged defaults",
+        "summary": "Subsidiaries SCS and W&W reached an amicable payment arrangement with IFS Capital (Malaysia) over alleged outstanding sums, after notices of breach and demand over alleged payment defaults first announced Nov 24. IFS agreed not to demand immediate full repayment if the agreed schedule is met. Payments are without prejudice and not an admission that the disputed agreements are valid. Amount and schedule were not disclosed.",
+        "date": "2026-12-25",
+        "source_name": "Business Today",
+        "source_url": "https://www.businesstoday.com.my/2026/12/25/straits-energy-reaches-payment-arrangement-with-ifs-capital-over-disputed-defaults/",
+        "caution": "Defaults are alleged and disputed. The Dec 24 Bursa filing was covered by The Edge on Dec 24; this Business Today article is dated Dec 25.",
+        "negative_type": "default"
+      }
+    ],
+    "recommended": []
+  }
+}
