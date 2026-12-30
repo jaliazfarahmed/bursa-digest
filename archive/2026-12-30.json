@@ -1,0 +1,139 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-30",
+  "updated_at": "2026-12-30T10:08:43+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Lianson Fleet Group Bhd",
+        "stock_code": "LFG",
+        "category": "contract",
+        "headline": "Lianson Fleet wins 15-year TNB coal shipping contract",
+        "summary": "Lianson Fleet's 70%-owned subsidiary Regulus Offshore accepted a letter of award from TNB Fuel Services to provide a newly built Panamax-class bulk carrier to transport coal. The contract runs from January 2027 to December 2041 and covers an indicative 15 million tonnes; its value was not disclosed.",
+        "date": "2026-12-29",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831352",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": null,
+        "counterparty": "TNB Fuel Services Sdn Bhd"
+      },
+      {
+        "company": "MUI Properties Bhd",
+        "stock_code": "MUIPROP",
+        "category": "contract",
+        "headline": "MUI Properties forms JV for RM150mil Negeri Sembilan industrial project",
+        "summary": "MUI Properties' indirect 60%-owned subsidiary West Synergy signed a joint venture agreement with Century Marque to develop 142 factories in Bandar Springhill, Negeri Sembilan, with an estimated net development value of RM150mil. The two-phase project spans five years from the date the agreement becomes unconditional; West Synergy provides the land and Century Marque funds and undertakes the development.",
+        "date": "2026-12-29",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831342",
+        "caution": "RM150mil is the estimated net development value, not a contract payment. The five-year period starts when the JV agreement becomes unconditional.",
+        "deal_type": "jv",
+        "binding": true,
+        "value_rm": 150000000,
+        "counterparty": "Century Marque Sdn Bhd"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Top Glove Corp Bhd",
+        "stock_code": "TOPGLOV",
+        "category": "positive",
+        "headline": "Top Glove 1Q27 net profit rises to RM106.4mil; FY26 profit nearly triples",
+        "summary": "Net profit for 1Q27 ended Nov 30 rose to RM106.4mil from RM38.6mil a year earlier, as revenue climbed 40% to RM1.23bil. FY26 net profit nearly tripled to RM308.4mil from RM105.3mil, and the company declared a final dividend of 1.5 sen per share.",
+        "date": "2026-12-29",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/29/top-gloves-comeback-gathers-pace",
+        "caution": "1Q27 net profit fell about 33% quarter-on-quarter; the company cited higher gas tariffs and volatile raw material costs."
+      },
+      {
+        "company": "Kim Loong Resources Bhd",
+        "stock_code": "KMLOONG",
+        "category": "positive",
+        "headline": "Kim Loong 3Q net profit rises 21.4% to RM53.29mil; declares 3 sen special dividend",
+        "summary": "Kim Loong's net profit for the third quarter ended Oct 31, 2026 rose 21.4% year on year to RM53.29mil from RM43.88mil, while revenue increased 7.8% to RM505.68mil. It declared a special dividend of 3 sen per share, payable on Feb 16.",
+        "date": "2026-12-29",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831355",
+        "caution": "Kim Loong lowered its FY27 fresh fruit bunch production target to 305,000 tonnes. Bursa filing identifies this quarter as FY27; The Edge labels it 3QFY2026 in one passage."
+      },
+      {
+        "company": "VisDynamics Holdings Bhd",
+        "stock_code": "VIS",
+        "category": "positive",
+        "headline": "VisDynamics turns around to FY26 net profit of RM5.67mil",
+        "summary": "VisDynamics reported a net profit of RM5.665mil for FY26 ended Oct 31, 2026, reversing a net loss of RM2.129mil a year earlier. Fourth-quarter net profit rose to RM4.341mil from RM672,000, while full-year revenue increased to RM35.118mil from RM20.465mil.",
+        "date": "2026-12-29",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11722156",
+        "caution": "Unaudited figures."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Crescendo Corp Bhd",
+        "stock_code": "CRESNDO",
+        "category": "negative",
+        "headline": "Crescendo 3Q27 net profit plunges 95.7% to RM3.02mil",
+        "summary": "Crescendo's net profit for the third quarter ended Oct 31, 2026 fell 95.7% year on year to RM3.02mil from RM70.42mil, in the absence of data centre land sales. Revenue fell 78.8% to RM45.82mil from RM216.5mil.",
+        "date": "2026-12-29",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831347",
+        "caution": "Mixed results: nine-month net profit rose 129.4% to RM209.33mil, and Crescendo declared a 2 sen special dividend, down from 6 sen a year earlier.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "BV Land Holdings Bhd",
+        "stock_code": "BVLH",
+        "category": "negative",
+        "headline": "BV Land first-half net profit falls 54.9% to RM264,000",
+        "summary": "BV Land's net profit for the half year ended Oct 31, 2026 fell 54.9% to RM264,000 from RM586,000 a year earlier. Revenue declined to RM5.255mil from RM6.253mil.",
+        "date": "2026-12-29",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11721999",
+        "caution": "Unaudited figures.",
+        "negative_type": "earnings_decline"
+      },
+      {
+        "company": "PETRONAS Chemicals Group Bhd",
+        "stock_code": "PCHEM",
+        "category": "negative",
+        "headline": "PETRONAS Chemicals' Pengerang recycling plant stalled amid contractor lawsuit",
+        "summary": "PETRONAS Chemicals' planned plastics recycling plant in Pengerang has stalled amid a lawsuit filed by contractor Mutiara Etnik against its subsidiary Kytari, which terminated the contract in January 2025. The Court of Appeal barred Kytari from claiming or using a RM42.8mil bank guarantee pending the High Court's decision; Kytari filed a RM79.3mil counterclaim.",
+        "date": "2026-12-29",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831328",
+        "caution": "Legal proceedings are ongoing; the next hearing is scheduled for Jan 4.",
+        "negative_type": "legal"
+      },
+      {
+        "company": "PRG Holdings Bhd",
+        "stock_code": "PRG",
+        "category": "negative",
+        "headline": "PRG subsidiary served with application for leave to bring derivative proceedings",
+        "summary": "Premier Baycity Sdn Bhd, an indirect 51%-owned subsidiary of PRG Holdings through PRG Property, was served on Dec 29 with an originating summons filed by Baycity Park Sdn Bhd, Dato' Sheah Kok Fah and Dato' Zainuddin bin Abd Rahman seeking leave to commence derivative proceedings in its name. PRG is under interim judicial management.",
+        "date": "2026-12-29",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11722251",
+        "caution": "The filing gives limited details; the applicants are seeking leave, and no court decision is reported.",
+        "negative_type": "legal"
+      },
+      {
+        "company": "YTL Power International Bhd",
+        "stock_code": "YTLPOWR",
+        "category": "negative",
+        "headline": "YTL Power's Wessex Water faces UK prosecution over alleged illegal sewage discharges",
+        "summary": "The UK Environment Agency is moving to prosecute YTL Power subsidiary Wessex Water for alleged illegal sewage discharges and environmental permit breaches, according to TA Research. Specific treatment sites and offences have not been named, and a court summons and first hearing date are pending.",
+        "date": "2026-12-29",
+        "source_name": "The Star",
+        "source_url": "https://www.thestar.com.my/business/business-news/2026/12/29/wessex-poses-limited-risk-to-ytl",
+        "caution": "Allegations only; potential financial impact is unclear. TA Research described the risk as limited.",
+        "negative_type": "legal"
+      }
+    ],
+    "recommended": []
+  }
+}
