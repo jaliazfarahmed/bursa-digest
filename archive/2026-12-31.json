@@ -1,0 +1,162 @@
+{
+  "version": "1.0",
+  "digest_date": "2026-12-31",
+  "updated_at": "2026-12-31T10:05:00+08:00",
+  "timezone": "Asia/Kuala_Lumpur",
+  "source": "BMB News Bot",
+  "sections": {
+    "contract": [
+      {
+        "company": "Inta Bina Group Bhd",
+        "stock_code": "INTA",
+        "category": "contract",
+        "headline": "Inta Bina accepts RM166.37mil Gamuda Cove construction letter of award",
+        "summary": "Inta Bina's wholly owned subsidiary Inta Bina Sdn Bhd accepted a letter of award from Gamuda Land (T12) Sdn Bhd for main building and infrastructure works at a gated-and-guarded strata residential development at Gamuda Cove, Kuala Langat, for a contract sum of RM166.368mil. The contract is scheduled to start on Jan 18, 2027 and be completed by April 17, 2029, a period of 27 months.",
+        "date": "2026-12-30",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831512",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 166368000,
+        "counterparty": "Gamuda Land (T12) Sdn Bhd"
+      },
+      {
+        "company": "Teladan Group Bhd",
+        "stock_code": "TELADAN",
+        "category": "contract",
+        "headline": "Teladan signs JV for RM76mil apartment project in Melaka",
+        "summary": "Teladan's wholly owned subsidiary Teladan Setia signed a joint venture agreement with Fullrise Resources to develop a mid-range apartment project with an estimated gross development value of RM76mil in Bachang, Melaka. The project comprises a 13-storey block with 183 residential units. Teladan Setia will bear the development cost and retain sales proceeds, while Fullrise retains legal ownership of the land.",
+        "date": "2026-12-30",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831503",
+        "caution": "RM76mil is the estimated gross development value, not a contract payment.",
+        "deal_type": "jv",
+        "binding": true,
+        "value_rm": 76000000,
+        "counterparty": "Fullrise Resources Sdn Bhd"
+      },
+      {
+        "company": "Duopharma Biotech Bhd",
+        "stock_code": "DPHARMA",
+        "category": "contract",
+        "headline": "Duopharma inks 10-year insulin manufacturing deal with Biocon",
+        "summary": "Duopharma's wholly owned subsidiary Duopharma (M) entered into an exclusive contract manufacturing agreement with Biocon to undertake fill-and-finish manufacturing of recombinant human insulin for tender supplies in Malaysia. The agreement runs for 10 years from the commercial launch of the products and is extendable by mutual agreement. The contract value was not disclosed.",
+        "date": "2026-12-30",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831505",
+        "caution": null,
+        "deal_type": "contract",
+        "binding": true,
+        "value_rm": null,
+        "counterparty": "Biocon Sdn Bhd"
+      },
+      {
+        "company": "Cosmos Technology International Bhd",
+        "stock_code": "COSMOS",
+        "category": "contract",
+        "headline": "Cosmos accepts RM4.11mil water-treatment letters of acceptance",
+        "summary": "Cosmos's wholly owned subsidiary Cosmos Instruments accepted three letters of acceptance from Syarikat Air Terengganu for PLC telemetry and SCADA works at the Bukit Bunga and Bukit Bauk water treatment plants, and for inspection and repair of signal cables at the Kepong 2 water treatment plant. The contracts total RM4.11mil. Two run for 12 months with expected completion on Dec 22, 2027, and the third runs for three months from Dec 23, 2026 to March 22, 2027.",
+        "date": "2026-12-30",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11722472",
+        "caution": null,
+        "deal_type": "loa",
+        "binding": true,
+        "value_rm": 4110000,
+        "counterparty": "Syarikat Air Terengganu Sdn Bhd"
+      },
+      {
+        "company": "Sime Darby Property Bhd",
+        "stock_code": "SIMEPROP",
+        "category": "contract",
+        "headline": "Sime Darby Property completes RM160mil Wisma UniRazak acquisition",
+        "summary": "Sime Darby Property said the proposed acquisition of Wisma UniRazak, a freehold parcel with a 15-storey office building and one level of basement car park, by its wholly owned subsidiary Sime Darby Property (KLGCC Resort) from Permodalan Nasional Berhad for RM160.0mil was completed on Dec 30, 2026.",
+        "date": "2026-12-30",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11722588",
+        "caution": "Completion of an acquisition first announced earlier in 2026.",
+        "deal_type": "acquisition",
+        "binding": true,
+        "value_rm": 160000000,
+        "counterparty": "Permodalan Nasional Berhad"
+      }
+    ],
+    "positive": [
+      {
+        "company": "Pekat Group Bhd",
+        "stock_code": "PEKAT",
+        "category": "positive",
+        "headline": "Pekat nine-month net profit rises; Apex Power beats profit guarantee by RM6.99mil",
+        "summary": "Pekat's 60%-owned Apex Power recorded cumulative audited profit after tax of RM54.99mil for the guaranteed financial years, exceeding the RM48mil profit guarantee by RM6.99mil. At group level, Pekat recorded net profit of RM39.66mil, compared with RM33.35mil a year earlier, while revenue rose 24% to RM520.77mil for the nine months ended Sept 30, 2026.",
+        "date": "2026-12-30",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831509",
+        "caution": "The profit-guarantee surplus relates to Apex Power, not Pekat's group results. Beating the guarantee allows release of a RM28.8mil retention sum to the vendor."
+      }
+    ],
+    "negative": [
+      {
+        "company": "Ray Go Solar Holdings Bhd",
+        "stock_code": "RGS",
+        "category": "negative",
+        "headline": "Ray Go Solar swings to half-year net loss of RM1.77mil",
+        "summary": "Ray Go Solar reported a net loss attributable to shareholders of RM1.766mil for the half year ended Oct 31, 2026, compared with a net profit of RM1.126mil a year earlier. Revenue for the half year fell to RM14.535mil from RM33.388mil.",
+        "date": "2026-12-30",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11722470",
+        "caution": "Unaudited figures.",
+        "negative_type": "loss"
+      },
+      {
+        "company": "Techbase Industries Bhd",
+        "stock_code": "TECHBASE",
+        "category": "negative",
+        "headline": "Techbase posts narrower 1Q loss of RM5.51mil",
+        "summary": "Techbase reported a net loss attributable to shareholders of RM5.513mil for the first quarter ended Oct 31, 2026, narrower than the RM22.114mil loss a year earlier. Revenue rose slightly to RM32.355mil from RM31.638mil.",
+        "date": "2026-12-30",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11722714",
+        "caution": "Unaudited figures. The loss narrowed year on year, but the quarter was still loss-making. Figures exclude discontinued operations.",
+        "negative_type": "loss"
+      },
+      {
+        "company": "Nexgram Holdings Bhd",
+        "stock_code": "NEXGRAM",
+        "category": "negative",
+        "headline": "Bursa rejects Nexgram's request for more time to release quarterly results",
+        "summary": "Nexgram faces the risk of a trading suspension from Jan 11, 2027 after Bursa Malaysia rejected its application to extend until Jan 8 the deadline for its results for the first quarter ended Oct 31, 2026. The deadline remains Dec 31, 2026. If the results are still outstanding six months after that deadline, the exchange will start delisting proceedings.",
+        "date": "2026-12-30",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831517",
+        "caution": "Suspension is conditional on the results not being released within five market days of the Dec 31 deadline.",
+        "negative_type": "regulatory"
+      },
+      {
+        "company": "CIMB Group Holdings Bhd",
+        "stock_code": "CIMB",
+        "category": "negative",
+        "headline": "Singapore fines CIMB US$1.7mil for anti-money-laundering lapses",
+        "summary": "The Monetary Authority of Singapore fined CIMB Bank's Singapore branch S$2.2mil (US$1.7mil) for breaching anti-money laundering and countering the financing of terrorism rules. The breaches, from November 2019 to March 2023, included failures to adequately review unusually large transactions that were inconsistent with customers' profiles.",
+        "date": "2026-12-31",
+        "source_name": "The Edge Malaysia",
+        "source_url": "https://theedgemalaysia.com/node/831541",
+        "caution": "The fine was imposed on CIMB Bank's Singapore branch. MAS said the penalty has been paid and remedial actions taken.",
+        "negative_type": "regulatory"
+      },
+      {
+        "company": "Aurelius Technologies Bhd",
+        "stock_code": "ATECH",
+        "category": "negative",
+        "headline": "Aurelius subsidiary served with writ by Mogultech International",
+        "summary": "Aurelius Technologies said its wholly owned subsidiary BCM Electronics Corporation was served on Dec 30, 2026 with a writ of summons and statement of claim dated Dec 21, 2026, filed by Hong Kong-incorporated Mogultech International in the Kuala Lumpur High Court.",
+        "date": "2026-12-30",
+        "source_name": "Bursa Malaysia announcement (via KLSE Screener)",
+        "source_url": "https://www.klsescreener.com/v2/announcements/view/11722704",
+        "caution": "The announcement refers to an attachment for further details; the claim amount was not stated in the announcement text.",
+        "negative_type": "legal"
+      }
+    ],
+    "recommended": []
+  }
+}
